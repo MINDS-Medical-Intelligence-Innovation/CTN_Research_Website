@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-14T02:46:33.716Z",
+  "generated": "2026-11-21T03:36:57.120Z",
   "source": "pubmed",
   "items": [
     {
@@ -1427,6 +1427,194 @@
       "departments": [],
       "keywords": [],
       "abstract": "IgG4-related disease is a chronic, immune-mediated, systemic condition that presents as tumour-like masses. Since publication of the last international consensus statement on the treatment of IgG4-related disease in 2015, the related literature has expanded considerably, with two phase 3, randomised, placebo-controlled trials published within the past 2 years. This foundation of evidence for treatment decisions justified new, dedicated treatment guidelines. 62 investigators-comprising 52 physicians, one medical reference librarian, eight patients, and one caregiver from 15 countries across six continents-were assembled to form a treatment guidelines group. The physicians had a broad range of specialties and patient representation spanned the full spectrum of organ involvement. The treatment guidelines group generated 183 candidate questions, which were consolidated into 40 final questions approved by the IgG4ward! Advisory Board. These questions formed the basis of a systematic literature search, led by a medical reference librarian, which informed the development of 28 treatment statements. Supporting evidence for each statement was independently graded using the 2011 Oxford…"
+    },
+    {
+      "pmid": "43039103",
+      "doi": "10.1016/j.jaip.2026.10.040",
+      "title": "How Allergists Choose Allergen Immunotherapy: A Worldwide Data-Driven Cluster Analysis.",
+      "journal": "The journal of allergy and clinical immunology. In practice",
+      "journalAbbrev": "J Allergy Clin Immunol Pract",
+      "year": 2026,
+      "month": 11,
+      "authors": [
+        {
+          "name": "Demoly P",
+          "campbelltown": false
+        },
+        {
+          "name": "Rodríguez Del Rio P",
+          "campbelltown": false
+        },
+        {
+          "name": "Vidal C",
+          "campbelltown": false
+        },
+        {
+          "name": "Caimmi DP",
+          "campbelltown": false
+        },
+        {
+          "name": "Rico Nieto P",
+          "campbelltown": false
+        },
+        {
+          "name": "Zhu R",
+          "campbelltown": false
+        },
+        {
+          "name": "Ali Al-Nesf M",
+          "campbelltown": false
+        },
+        {
+          "name": "Larenas-Linnemann D",
+          "campbelltown": false
+        },
+        {
+          "name": "Bulkhi A",
+          "campbelltown": false
+        },
+        {
+          "name": "Cardet JC",
+          "campbelltown": false
+        },
+        {
+          "name": "Sánchez JM",
+          "campbelltown": false
+        },
+        {
+          "name": "Aguilar JA",
+          "campbelltown": false
+        },
+        {
+          "name": "Almendarez C",
+          "campbelltown": false
+        },
+        {
+          "name": "Ashkanani F",
+          "campbelltown": false
+        },
+        {
+          "name": "Caimmi S",
+          "campbelltown": false
+        },
+        {
+          "name": "Chen H",
+          "campbelltown": false
+        },
+        {
+          "name": "Chérrez-Ojeda I",
+          "campbelltown": false
+        },
+        {
+          "name": "D'Auria E",
+          "campbelltown": false
+        },
+        {
+          "name": "Dramburg S",
+          "campbelltown": false
+        },
+        {
+          "name": "Ebisawa M",
+          "campbelltown": false
+        },
+        {
+          "name": "Fusayasu N",
+          "campbelltown": false
+        },
+        {
+          "name": "Gómez MR",
+          "campbelltown": false
+        },
+        {
+          "name": "González-Diaz SN",
+          "campbelltown": false
+        },
+        {
+          "name": "Irani C",
+          "campbelltown": false
+        },
+        {
+          "name": "Kamaev A",
+          "campbelltown": false
+        },
+        {
+          "name": "Katelaris CH",
+          "campbelltown": true
+        },
+        {
+          "name": "Kaur N",
+          "campbelltown": false
+        },
+        {
+          "name": "Kurbacheva O",
+          "campbelltown": false
+        },
+        {
+          "name": "Larco JI",
+          "campbelltown": false
+        },
+        {
+          "name": "Li M",
+          "campbelltown": false
+        },
+        {
+          "name": "Monge-Ortega OP",
+          "campbelltown": false
+        },
+        {
+          "name": "Moreno P",
+          "campbelltown": false
+        },
+        {
+          "name": "Pfaar O",
+          "campbelltown": false
+        },
+        {
+          "name": "Pozo Beltrán CF",
+          "campbelltown": false
+        },
+        {
+          "name": "Rubio M",
+          "campbelltown": false
+        },
+        {
+          "name": "Sedo G",
+          "campbelltown": false
+        },
+        {
+          "name": "Uriarte SA",
+          "campbelltown": false
+        },
+        {
+          "name": "Yang L",
+          "campbelltown": false
+        },
+        {
+          "name": "Casale TB",
+          "campbelltown": false
+        },
+        {
+          "name": "Calderon MA",
+          "campbelltown": false
+        },
+        {
+          "name": "CHOICE Survey Team",
+          "campbelltown": false
+        }
+      ],
+      "campbelltownLed": false,
+      "departments": [],
+      "keywords": [
+        "Allergen immunotherapy",
+        "asthma",
+        "clusters",
+        "prescription",
+        "real-life",
+        "rhinitis",
+        "subcutaneous immunotherapy",
+        "sublingual immunotherapy"
+      ],
+      "abstract": "BACKGROUND: Most clinical data on allergen immunotherapy (AIT) focus on efficacy and safety, whereas limited information is available on the real-world clinical drivers guiding AIT prescribing. OBJECTIVE: To identify the main drivers influencing AIT prescribing in routine practice. METHODS: This prospective, multicenter, international observational study used a web-based survey conducted in 20 countries across 8 geographic regions. Two anonymous questionnaires were completed: one by participating physicians and one for each patient initiating subcutaneous or sublingual AIT (drops or tablets) according to local standards of care. Eligible patients had IgE-mediated respiratory allergy to pollens, house dust mite, animal dander, and/or molds. Data were collected centrally and analyzed by an independent third party using descriptive statistics and cluster analysis. RESULTS: Questionnaires were obtained from 467 physicians and 11,550 patients. Physicians were predominantly allergists with substantial experience prescribing AIT. Most patients had allergic rhinitis (97.7%), and 35.6% had allergic asthma. Disease severity, patient preferences, biological activity (extract allergenic…"
     },
     {
       "pmid": "42386477",
@@ -2864,42 +3052,6 @@
       ],
       "keywords": [],
       "abstract": ""
-    },
-    {
-      "pmid": "42785185",
-      "doi": "10.1016/j.explore.2026.103532",
-      "title": "'Built with strong foundations, shaped by care and connection': Qualitative findings about the therapeutic relationship from the helping suppOrt individuals pregnant after experiencing a stillbirth (HOPES) study.",
-      "journal": "Explore (New York, N.Y.)",
-      "journalAbbrev": "Explore (NY)",
-      "year": 2026,
-      "month": 9,
-      "authors": [
-        {
-          "name": "Fogarty S",
-          "campbelltown": false
-        },
-        {
-          "name": "Heazell AEP",
-          "campbelltown": false
-        },
-        {
-          "name": "Munk N",
-          "campbelltown": false
-        },
-        {
-          "name": "Hay P",
-          "campbelltown": true
-        }
-      ],
-      "campbelltownLed": true,
-      "departments": [],
-      "keywords": [
-        "Massage therapy",
-        "Pregnancy after loss",
-        "Therapeutic alliance",
-        "Therapeutic relationships"
-      ],
-      "abstract": "BACKGROUND: Individuals pregnant after a loss want healthcare providers to be knowledgeable, kind and empathetic. The quality of the therapeutic relationship healthcare providers develops impacts psychological well-being as well as the overall experience of maternity care. The experience of the therapeutic relationship and attributes of massage therapists that are important to women receiving massage in a pregnancy after stillbirth are unknown. AIM: To explore how women who received massage therapy during pregnancy after stillbirth experienced the therapeutic relationship, including the therapist attributes and relational elements they valued, and how these contributed to their perceptions the experience of care. METHODS: Mixed methods incorporating semi-structured interviews in a sub-sample of the Helping support women in a Pregnancy after Stillbirth (HOPES) participants (n=33) and the Consultation and Relational Empathy (CARE) questionnaire data. Interview transcripts were analysed using an inductive thematic approach and the CARE data were tallied and reported. FINDINGS: An overarching theme of 'built with strong foundations, shaped by care and connection' was derived. The…"
     },
     {
       "pmid": "42814486",
@@ -8717,6 +8869,42 @@
         "Weight stigma"
       ],
       "abstract": "OBJECTIVES: To understand perspectives of primary care professionals and trainee primary care professionals on discussions with higher weight patients focused on weight management support, particularly the barriers and facilitators to these discussions. METHODS: Qualified primary care professionals and trainee primary care professionals (N = 91) at varying career stages within Australia completed an online survey (as part of a larger study) with a series of open-ended questions about their experiences and requirements to facilitate effective weight-related discussions with higher weight patients. Survey responses were qualitatively analysed using thematic and content analysis. RESULTS: From the analyses, participants recognised their strengths, including non-judgemental and non-blaming attitudes, empathy and providing practical and tailored weight management solutions. Participants also indicated a need for more time and resources to deliver comprehensive, tailored care sensitively. Perceived barriers included appointment length/time and patient financial constraints for extended consultations, limited familiarity with suitable weight management options and challenges prioritising…"
+    },
+    {
+      "pmid": "42785185",
+      "doi": "10.1016/j.explore.2026.103532",
+      "title": "'Built with strong foundations, shaped by care and connection': Qualitative findings about the therapeutic relationship from the helping suppOrt individuals pregnant after experiencing a stillbirth (HOPES) study.",
+      "journal": "Explore (New York, N.Y.)",
+      "journalAbbrev": "Explore (NY)",
+      "year": 2026,
+      "month": null,
+      "authors": [
+        {
+          "name": "Fogarty S",
+          "campbelltown": false
+        },
+        {
+          "name": "Heazell AEP",
+          "campbelltown": false
+        },
+        {
+          "name": "Munk N",
+          "campbelltown": false
+        },
+        {
+          "name": "Hay P",
+          "campbelltown": true
+        }
+      ],
+      "campbelltownLed": true,
+      "departments": [],
+      "keywords": [
+        "Massage therapy",
+        "Pregnancy after loss",
+        "Therapeutic alliance",
+        "Therapeutic relationships"
+      ],
+      "abstract": "BACKGROUND: Individuals pregnant after a loss want healthcare providers to be knowledgeable, kind and empathetic. The quality of the therapeutic relationship healthcare providers develops impacts psychological well-being as well as the overall experience of maternity care. The experience of the therapeutic relationship and attributes of massage therapists that are important to women receiving massage in a pregnancy after stillbirth are unknown. AIM: To explore how women who received massage therapy during pregnancy after stillbirth experienced the therapeutic relationship, including the therapist attributes and relational elements they valued, and how these contributed to their perceptions the experience of care. METHODS: Mixed methods incorporating semi-structured interviews in a sub-sample of the Helping support women in a Pregnancy after Stillbirth (HOPES) participants (n=33) and the Consultation and Relational Empathy (CARE) questionnaire data. Interview transcripts were analysed using an inductive thematic approach and the CARE data were tallied and reported. FINDINGS: An overarching theme of 'built with strong foundations, shaped by care and connection' was derived. The…"
     },
     {
       "pmid": "42367347",

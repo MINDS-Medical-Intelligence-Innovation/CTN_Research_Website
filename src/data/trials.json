@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-14T02:46:34.412Z",
+  "generated": "2026-11-21T03:36:57.912Z",
   "source": "clinicaltrials.gov",
   "items": [
     {
@@ -135,7 +135,7 @@
     {
       "nctId": "NCT06310356",
       "title": "Continuous Glucose Monitoring for Women With Gestational Diabetes",
-      "status": "RECRUITING",
+      "status": "ACTIVE_NOT_RECRUITING",
       "phase": "NA",
       "conditions": [
         "Gestational Diabetes"
@@ -143,7 +143,7 @@
       "facility": "Campbelltown Hospital",
       "url": "https://clinicaltrials.gov/study/NCT06310356",
       "briefSummary": "There are a few ongoing large randomized controlled trials (RCT's) on continuous glucose monitoring (CGM) in women with gestational diabetes (GDM) powered for pregnancy outcomes. However, none of these studies included women diagnosed with early GDM. The CORDELIA trial is a Belgian-Australian open-label multi-centric RCT with 16 centers in women with GDM (including both early and late GDM). Women will be randomized 1/1 to either treatment with CGM (intervention group, Freestyle Libre 3 +) or continue with self-monitoring of blood glucose (SMBG) with glucometer in line with normal routine…",
-      "lastUpdate": "2026-06-09"
+      "lastUpdate": "2026-11-20"
     },
     {
       "nctId": "NCT07789015",
