@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-21T03:36:57.120Z",
+  "generated": "2026-11-28T04:22:46.468Z",
   "source": "pubmed",
   "items": [
     {
@@ -193,6 +193,48 @@
         "Wellbeing"
       ],
       "abstract": "BACKGROUND: Stillbirth has profound and enduring effects on women, particularly in subsequent pregnancies, which have a heavy emotional toll. Thus, we conducted a feasibility trial: Helping suppOrt individuals Pregnant after Experiencing a Stillbirth (HOPES). AIM: To present qualitative findings from the HOPES trial, exploring how massage therapy was experienced and perceived by women in a pregnancy after stillbirth. METHODS: A qualitative study incorporating individual interviews and data from the validated patient reported outcome measurement tool: Measure Yourself Concerns and Wellbeing (MYCaW). Semi-structured interviews were conducted in a sub-sample of HOPES participants. Open-ended MYCaW responses were examined using summative content analysis, while interview transcripts were analysed using an inductive thematic approach. FINDINGS: Thirty-three women participating in the HOPES study were interviewed. An overarching theme of restorative connection through support was derived through integrating the MYCaW analysis and the interview sub-themes. Massage therapy supported women to reconnect with themselves in nurturing ways, facilitated adaptive coping, and supported moments of…"
+    },
+    {
+      "pmid": "42701933",
+      "doi": "10.1007/s12328-026-02446-6",
+      "title": "Flucytosine-induced colitis mimicking a flare of ulcerative colitis: a diagnostic challenge in pulmonary cryptococcal infection.",
+      "journal": "Clinical journal of gastroenterology",
+      "journalAbbrev": "Clin J Gastroenterol",
+      "year": 2026,
+      "month": 12,
+      "authors": [
+        {
+          "name": "Jia K",
+          "campbelltown": true
+        },
+        {
+          "name": "O'Neill R",
+          "campbelltown": true
+        },
+        {
+          "name": "Lee C",
+          "campbelltown": true
+        },
+        {
+          "name": "Lin Y",
+          "campbelltown": false
+        },
+        {
+          "name": "Verdon C",
+          "campbelltown": true
+        }
+      ],
+      "campbelltownLed": true,
+      "departments": [
+        "Gastroenterology and Hepatology"
+      ],
+      "keywords": [
+        "Drug-induced colitis",
+        "Flucytosine",
+        "Inflammatory bowel disease",
+        "Ulcerative colitis"
+      ],
+      "abstract": "Flucytosine-induced colitis is exceedingly rare with very few cases reported in the literature. We present a case of a 56-year-old male with history of ulcerative colitis and seronegative spondyloarthropathy who developed abdominal pain, diarrhoea and rectal bleeding following commencement of flucytosine and amphotericin B for cryptococcal empyema. The clinical features and biochemistry initially raised concern for an ulcerative colitis flare. Histopathology demonstrated features of an acute colitis. Subsequent cessation of flucytosine without alteration to management of his underlying ulcerative colitis led to a rapid and complete resolution of symptoms, supporting a diagnosis of flucytosine-induced colitis. This case highlights the importance of considering a drug-induced colitis in patients with inflammatory bowel disease presenting with new or worsening gastrointestinal symptoms. Accurate differentiation from disease flare is essential to avoid unnecessary changes or escalation in immunosuppressive therapy."
     },
     {
       "pmid": "42820864",
@@ -1617,6 +1659,355 @@
       "abstract": "BACKGROUND: Most clinical data on allergen immunotherapy (AIT) focus on efficacy and safety, whereas limited information is available on the real-world clinical drivers guiding AIT prescribing. OBJECTIVE: To identify the main drivers influencing AIT prescribing in routine practice. METHODS: This prospective, multicenter, international observational study used a web-based survey conducted in 20 countries across 8 geographic regions. Two anonymous questionnaires were completed: one by participating physicians and one for each patient initiating subcutaneous or sublingual AIT (drops or tablets) according to local standards of care. Eligible patients had IgE-mediated respiratory allergy to pollens, house dust mite, animal dander, and/or molds. Data were collected centrally and analyzed by an independent third party using descriptive statistics and cluster analysis. RESULTS: Questionnaires were obtained from 467 physicians and 11,550 patients. Physicians were predominantly allergists with substantial experience prescribing AIT. Most patients had allergic rhinitis (97.7%), and 35.6% had allergic asthma. Disease severity, patient preferences, biological activity (extract allergenic…"
     },
     {
+      "pmid": "43102739",
+      "doi": "10.1007/s11255-026-05503-8",
+      "title": "Diagnostic accuracy of Cxbladder Monitor compared with surveillance cystoscopy in low- and intermediate-risk non-muscle-invasive bladder cancer: an exploratory prospective pilot study at two hospitals.",
+      "journal": "International urology and nephrology",
+      "journalAbbrev": "Int Urol Nephrol",
+      "year": 2026,
+      "month": 11,
+      "authors": [
+        {
+          "name": "Yang J",
+          "campbelltown": true
+        },
+        {
+          "name": "Bushati Y",
+          "campbelltown": true
+        },
+        {
+          "name": "Stanowski M",
+          "campbelltown": true
+        }
+      ],
+      "campbelltownLed": true,
+      "departments": [
+        "Urology"
+      ],
+      "keywords": [
+        "Cxbladder Monitor",
+        "Diagnostic accuracy",
+        "Non-muscle-invasive bladder cancer",
+        "Patient-reported outcomes",
+        "Surveillance cystoscopy",
+        "Urinary biomarkers"
+      ],
+      "abstract": "PURPOSE: Cxbladder Monitor (CxM) is a urinary biomarker with a high negative predictive value (NPV) for detecting bladder cancer recurrence. In this exploratory pilot, we evaluated the diagnostic performance of CxM against flexible cystoscopy in surveillance of low-risk and intermediate-risk non-muscle-invasive bladder cancer (NMIBC) and assessed patient-reported outcomes and procedure-level cost. METHODS: In this prospective study at two hospitals, 50 patients on annual surveillance for previously low-grade Ta NMIBC provided CxM urine tests immediately before flexible cystoscopy; the sample size was set by kit availability. Cystoscopy with histopathological confirmation was the reference standard. Patient experience was assessed with a self-completed, non-validated Likert questionnaire, and procedure-level costs were compared. RESULTS: Forty-six patients had valid paired CxM and cystoscopy results. Five recurrences were identified, all low-grade Ta, with no high-grade or muscle-invasive recurrences. CxM detected three recurrences, giving a sensitivity of 60% (95% CI 23-88) and specificity of 97.6% (95% CI 87-99.6). The positive predictive value was 75% (95% CI 30-95) and NPV…"
+    },
+    {
+      "pmid": "43098797",
+      "doi": "10.1016/j.hlc.2026.06.031",
+      "title": "Cardiovascular Complications of Methamphetamine Use: An Australian Perspective.",
+      "journal": "Heart, lung & circulation",
+      "journalAbbrev": "Heart Lung Circ",
+      "year": 2026,
+      "month": 11,
+      "authors": [
+        {
+          "name": "Lambert R",
+          "campbelltown": true
+        },
+        {
+          "name": "Stankovic B",
+          "campbelltown": false
+        },
+        {
+          "name": "Koloth Pradeep N",
+          "campbelltown": false
+        },
+        {
+          "name": "Kalasipudi R",
+          "campbelltown": false
+        },
+        {
+          "name": "Abimanju H",
+          "campbelltown": false
+        },
+        {
+          "name": "Matta MG",
+          "campbelltown": false
+        }
+      ],
+      "campbelltownLed": true,
+      "departments": [],
+      "keywords": [
+        "Arrhythmias",
+        "Arterial hypertension",
+        "Cardiomyopathy",
+        "Coronary artery disease",
+        "Methamphetamine",
+        "Substance use"
+      ],
+      "abstract": "BACKGROUND: Methamphetamine use is increasing in Australia and internationally, with cardiovascular disease emerging as a major contributor to morbidity and mortality. Despite growing recognition of methamphetamine-associated cardiovascular disease, dedicated Australian clinical guidelines remain lacking. METHOD: A narrative review was performed with literature published between 2000 and 2025. Evidence relating to methamphetamine-associated coronary artery disease, pulmonary hypertension, cardiomyopathy, arrhythmias, and management was synthesised with emphasis on the Australian context. RESULTS: Methamphetamine contributes substantially to healthcare utilisation and cardiovascular morbidity in Australia. Chronic exposure is associated with accelerated coronary artery disease, myocardial infarction, pulmonary arterial hypertension, cardiomyopathy, arrhythmias, and sudden cardiac death. Methamphetamine-associated cardiomyopathy frequently presents with severe heart failure in younger patients, although partial reversibility may occur with abstinence. Managing methamphetamine-associated cardiovascular disease is complicated by psychosocial instability, relapse risk, and uncertainty…"
+    },
+    {
+      "pmid": "43080674",
+      "doi": "10.1183/23120541.01813-2025",
+      "title": "Cost savings associated with remission with mepolizumab in severe asthma: a cost comparison analysis.",
+      "journal": "ERJ open research",
+      "journalAbbrev": "ERJ Open Res",
+      "year": 2026,
+      "month": 11,
+      "authors": [
+        {
+          "name": "Harvey ES",
+          "campbelltown": false
+        },
+        {
+          "name": "McLoughlin RF",
+          "campbelltown": false
+        },
+        {
+          "name": "Reeves P",
+          "campbelltown": false
+        },
+        {
+          "name": "Dolja-Gore X",
+          "campbelltown": false
+        },
+        {
+          "name": "Thomas D",
+          "campbelltown": false
+        },
+        {
+          "name": "McDonald VM",
+          "campbelltown": false
+        },
+        {
+          "name": "Fricker M",
+          "campbelltown": false
+        },
+        {
+          "name": "Hamada Y",
+          "campbelltown": false
+        },
+        {
+          "name": "Bardin P",
+          "campbelltown": false
+        },
+        {
+          "name": "Peters M",
+          "campbelltown": false
+        },
+        {
+          "name": "Reynolds PN",
+          "campbelltown": false
+        },
+        {
+          "name": "Upham JW",
+          "campbelltown": false
+        },
+        {
+          "name": "Blakey J",
+          "campbelltown": false
+        },
+        {
+          "name": "Bowler S",
+          "campbelltown": false
+        },
+        {
+          "name": "Chien J",
+          "campbelltown": false
+        },
+        {
+          "name": "Chung LP",
+          "campbelltown": false
+        },
+        {
+          "name": "Farah CS",
+          "campbelltown": false
+        },
+        {
+          "name": "Gillman A",
+          "campbelltown": false
+        },
+        {
+          "name": "Harrington J",
+          "campbelltown": false
+        },
+        {
+          "name": "Hew M",
+          "campbelltown": false
+        },
+        {
+          "name": "Jenkins C",
+          "campbelltown": false
+        },
+        {
+          "name": "Katelaris CH",
+          "campbelltown": true
+        },
+        {
+          "name": "Katsoulotos GP",
+          "campbelltown": false
+        },
+        {
+          "name": "Kritikos V",
+          "campbelltown": false
+        },
+        {
+          "name": "Langton D",
+          "campbelltown": false
+        },
+        {
+          "name": "Lee J",
+          "campbelltown": false
+        },
+        {
+          "name": "Radhakrishna N",
+          "campbelltown": false
+        },
+        {
+          "name": "Wark PAB",
+          "campbelltown": false
+        },
+        {
+          "name": "Gibson PG",
+          "campbelltown": false
+        }
+      ],
+      "campbelltownLed": false,
+      "departments": [
+        "Immunology & Allergy Unit"
+      ],
+      "keywords": [],
+      "abstract": "BACKGROUND: The economic benefits of achieving remission in severe eosinophilic asthma (SEA) are unknown. METHODS: Asthma-related healthcare resource and non-biologic medication use costs during the second year of mepolizumab treatment were calculated for patients in the Australian Mepolizumab Registry. In cost comparison Analysis 1 (n=223), remission at 12 months was assessed with prospective evaluation of costs over the subsequent 12 months. Analysis 2 (n=222) evaluated remission at 24 months with retrospective evaluation of costs over the prior 12 months. Clinical remission was defined as: zero exacerbations (requiring hospitalisation, an emergency department (ED) visit or oral corticosteroid (OCS) use) and zero OCS use during the previous 6 months; and Asthma Control Questionnaire-5 ≤1. RESULTS: Clinical remission was achieved in 28% (Analysis 1) and 33% (Analysis 2) of patients receiving mepolizumab. Analysis 1 (prospective): annual mean costs during the second year of mepolizumab treatment were 45% lower in patients who had achieved remission (mean costs per patient for remission AUD 1318.19 (95% CI 972.45-1663.93) versus non-remission AUD 2405.63 (95% CI 1712.56-3098.70)).…"
+    },
+    {
+      "pmid": "43070571",
+      "doi": "10.70962/ASCIA2026abstract.P134",
+      "title": "Chronic Urticaria in the Australasian Dermatology Registry.",
+      "journal": "Journal of human immunity",
+      "journalAbbrev": "J Hum Immun",
+      "year": 2026,
+      "month": 11,
+      "authors": [
+        {
+          "name": "Katelaris C",
+          "campbelltown": true
+        },
+        {
+          "name": "Armstrong J",
+          "campbelltown": false
+        },
+        {
+          "name": "Armour K",
+          "campbelltown": false
+        },
+        {
+          "name": "Banney L",
+          "campbelltown": false
+        },
+        {
+          "name": "Browne I",
+          "campbelltown": false
+        },
+        {
+          "name": "da Silva E",
+          "campbelltown": false
+        },
+        {
+          "name": "Frith C",
+          "campbelltown": false
+        },
+        {
+          "name": "Fok J",
+          "campbelltown": false
+        },
+        {
+          "name": "Foley P",
+          "campbelltown": false
+        },
+        {
+          "name": "Luz D",
+          "campbelltown": false
+        },
+        {
+          "name": "Nolan R",
+          "campbelltown": false
+        },
+        {
+          "name": "Smith A",
+          "campbelltown": false
+        },
+        {
+          "name": "Zubrinch C",
+          "campbelltown": false
+        },
+        {
+          "name": "Kern J",
+          "campbelltown": false
+        }
+      ],
+      "campbelltownLed": true,
+      "departments": [],
+      "keywords": [],
+      "abstract": "INTRODUCTION: The Australasian Dermatology Registry (australasiandermatologyregistry.org.au) collects real-world data for people undergoing treatment for a variety of skin conditions, with chronic urticaria (including chronic spontaneous urticaria [CSU] and chronic inducible [CINDU]) added to the registry in May 2026. In collaboration with immunologists and dermatologists, the chronic urticaria module captures triggers, urticaria severity and control, impact on quality of life and daily activities, and pathology relevant to urticaria, in addition to core registry items including demographics, family history, comorbidities, vaccinations, quality of life (via the Dermatology Life Quality Index or DLQI), and medications. The aim of the registry is to provide real-world evidence of the effectiveness of current and emerging treatments, the risk factors for developing and the severity of skin conditions, and the impact on a patient's mental health and quality of life, and to provide a platform for research. METHOD: Patients attending participating clinics for management of their chronic urticaria are invited to enrol in the registry. Consent to participate is obtained via an electronic…"
+    },
+    {
+      "pmid": "43070538",
+      "doi": "10.70962/ASCIA2026abstract.CGR6",
+      "title": "The Antiphospholipid Patient Who Bleeds: Lupus Anticoagulant-Hypoprothrombinaemia Syndrome (LAHPS) and the Case Against Reflexive Anticoagulation.",
+      "journal": "Journal of human immunity",
+      "journalAbbrev": "J Hum Immun",
+      "year": 2026,
+      "month": 11,
+      "authors": [
+        {
+          "name": "Satouris P",
+          "campbelltown": true
+        },
+        {
+          "name": "Hsu D",
+          "campbelltown": false
+        },
+        {
+          "name": "Choudhury F",
+          "campbelltown": true
+        },
+        {
+          "name": "Keat K",
+          "campbelltown": true
+        }
+      ],
+      "campbelltownLed": true,
+      "departments": [
+        "Clinical Immunology and Allergy",
+        "Respiratory and Sleep Medicine"
+      ],
+      "keywords": [],
+      "abstract": "INTRODUCTION: Antiphospholipid syndrome (APS) is reflexively equated with thrombosis and anticoagulation. We present a case of a triple-positive patient whose dominant manifestations were instead bleeding and microvascular, presenting with lupus anticoagulant-hypoprothrombinaemia syndrome (LAHPS) and pulmonary capillaritis, illustrating that APS antibodies can cause bleeding and inflammatory microvascular disease, that treatment is immunosuppression, and that reflexive anticoagulation may harm. CASE: A 54-year-old man had persistently triple-positive antiphospholipid antibodies since age 28, identified during screening after his father died from APS-associated pulmonary capillaritis. Despite high-risk serology, he had no history of thrombosis. Investigation of prolonged coagulation studies demonstrated acquired factor II deficiency (9-11%) in the presence of a lupus anticoagulant. The prothrombin time was corrected on 1:1 mixing, while the activated partial thromboplastin time remained prolonged, indicating antibody-mediated prothrombin clearance coexisting with a lupus anticoagulant and confirming LAHPS. Years later, he developed bilateral ground-glass pulmonary infiltrates and…"
+    },
+    {
+      "pmid": "43070532",
+      "doi": "10.70962/ASCIA2026abstract.P163",
+      "title": "Early Clinical Experience with Switching Hereditary Angioedema Patients to Garadacimab: A Novel Treatment for Long-Term Prophylaxis.",
+      "journal": "Journal of human immunity",
+      "journalAbbrev": "J Hum Immun",
+      "year": 2026,
+      "month": 11,
+      "authors": [
+        {
+          "name": "Katelaris C",
+          "campbelltown": true
+        },
+        {
+          "name": "Burton P",
+          "campbelltown": true
+        },
+        {
+          "name": "Perram F",
+          "campbelltown": true
+        }
+      ],
+      "campbelltownLed": true,
+      "departments": [
+        "Immunology & Allergy Unit"
+      ],
+      "keywords": [],
+      "abstract": "INTRODUCTION: Garadacimab, an anti-factor 12α monoclonal antibody, has been shown to be an efficacious treatment for hereditary angioedema (HAE) with an acceptable safety profile. It has recently been Pharmaceutical Benefits Scheme (PBS)-listed in Australia for patients ≥12 yrs old who experience ≥12 attacks over 6 months or who switch from other long-term prophylactic treatments (LTPs). This audit summarises early clinical experience in patients switching to garadacimab from other LTPs or transitioning from treatment with \"on-demand\" therapies only. METHOD: All patients described have given consent for de-identified data to be used. Prior treatments, attack rates in the three months prior to switching, time on garadacimab, reason for switching, and Angioedema Control Test (AECT) after three months are presented. RESULTS: 13 HAE patients (12 type 1; 4 females) are described; 10 commenced garadacimab through an early-access programme, switching for reasons of convenience or because current treatment was not controlling attacks; three received garadacimab on the Vanguard Open Label Extension (OLE) study, receiving treatment for five years. Using the AECT, a score of ≥10 is…"
+    },
+    {
       "pmid": "42386477",
       "doi": "10.1016/j.alit.2026.05.003",
       "title": "Sustained clinical remission and relapse of severe eosinophilic asthma following long-term mepolizumab treatment.",
@@ -2793,48 +3184,6 @@
         "ultrasound"
       ],
       "abstract": "Effects of stroke therapies area highly time dependent but onset-to-treatment times for recanalizing treatment are mostly beyond optimal time windows. Mobile stroke units shorten time to treatment and improve functional outcome. However, costs and logistical demands preclude their widespread use. There is a pressing need for alternative prehospital diagnostic tools that enable early, on-site treatment and facilitate targeted transport in patients needing interventional therapies. This systematic review aimed at examining the current landscape of noncomputed tomography-based technologies for prehospital stroke diagnosis. We conducted a literature search of original research papers on predetermined technologies and through systematic scouting on PubMed and included papers in English found through MEDLINE and Embase, published until October 2025. Relevant papers not identified by the systematic search but known to the authors were included and indicated as such. The final review included 105 publications evaluating innovations in microwave, transcranial eddy current damping, volumetric impedance phase shift spectroscopy, ultrasound, magnetic resonance imaging, electroencephalography,…"
-    },
-    {
-      "pmid": "42701933",
-      "doi": "10.1007/s12328-026-02446-6",
-      "title": "Flucytosine-induced colitis mimicking a flare of ulcerative colitis: a diagnostic challenge in pulmonary cryptococcal infection.",
-      "journal": "Clinical journal of gastroenterology",
-      "journalAbbrev": "Clin J Gastroenterol",
-      "year": 2026,
-      "month": 9,
-      "authors": [
-        {
-          "name": "Jia K",
-          "campbelltown": true
-        },
-        {
-          "name": "O'Neill R",
-          "campbelltown": true
-        },
-        {
-          "name": "Lee C",
-          "campbelltown": true
-        },
-        {
-          "name": "Lin Y",
-          "campbelltown": false
-        },
-        {
-          "name": "Verdon C",
-          "campbelltown": true
-        }
-      ],
-      "campbelltownLed": true,
-      "departments": [
-        "Gastroenterology and Hepatology"
-      ],
-      "keywords": [
-        "Drug-induced colitis",
-        "Flucytosine",
-        "Inflammatory bowel disease",
-        "Ulcerative colitis"
-      ],
-      "abstract": "Flucytosine-induced colitis is exceedingly rare with very few cases reported in the literature. We present a case of a 56-year-old male with history of ulcerative colitis and seronegative spondyloarthropathy who developed abdominal pain, diarrhoea and rectal bleeding following commencement of flucytosine and amphotericin B for cryptococcal empyema. The clinical features and biochemistry initially raised concern for an ulcerative colitis flare. Histopathology demonstrated features of an acute colitis. Subsequent cessation of flucytosine without alteration to management of his underlying ulcerative colitis led to a rapid and complete resolution of symptoms, supporting a diagnosis of flucytosine-induced colitis. This case highlights the importance of considering a drug-induced colitis in patients with inflammatory bowel disease presenting with new or worsening gastrointestinal symptoms. Accurate differentiation from disease flare is essential to avoid unnecessary changes or escalation in immunosuppressive therapy."
     },
     {
       "pmid": "41183246",
