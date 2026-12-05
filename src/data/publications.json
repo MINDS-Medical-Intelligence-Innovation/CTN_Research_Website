@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T04:22:46.468Z",
+  "generated": "2026-12-05T03:55:48.865Z",
   "source": "pubmed",
   "items": [
     {
@@ -235,6 +235,122 @@
         "Ulcerative colitis"
       ],
       "abstract": "Flucytosine-induced colitis is exceedingly rare with very few cases reported in the literature. We present a case of a 56-year-old male with history of ulcerative colitis and seronegative spondyloarthropathy who developed abdominal pain, diarrhoea and rectal bleeding following commencement of flucytosine and amphotericin B for cryptococcal empyema. The clinical features and biochemistry initially raised concern for an ulcerative colitis flare. Histopathology demonstrated features of an acute colitis. Subsequent cessation of flucytosine without alteration to management of his underlying ulcerative colitis led to a rapid and complete resolution of symptoms, supporting a diagnosis of flucytosine-induced colitis. This case highlights the importance of considering a drug-induced colitis in patients with inflammatory bowel disease presenting with new or worsening gastrointestinal symptoms. Accurate differentiation from disease flare is essential to avoid unnecessary changes or escalation in immunosuppressive therapy."
+    },
+    {
+      "pmid": "42988678",
+      "doi": "10.1016/j.clcc.2026.09.003",
+      "title": "Real-World Treatment and Outcomes for Patients With Deficient Mismatch Repair Metastatic Colorectal Cancer Following Pembrolizumab Availability in Australia.",
+      "journal": "Clinical colorectal cancer",
+      "journalAbbrev": "Clin Colorectal Cancer",
+      "year": 2026,
+      "month": 12,
+      "authors": [
+        {
+          "name": "Kim GY",
+          "campbelltown": false
+        },
+        {
+          "name": "Wong V",
+          "campbelltown": false
+        },
+        {
+          "name": "Loft M",
+          "campbelltown": false
+        },
+        {
+          "name": "Lee B",
+          "campbelltown": false
+        },
+        {
+          "name": "Wong R",
+          "campbelltown": false
+        },
+        {
+          "name": "Chong G",
+          "campbelltown": false
+        },
+        {
+          "name": "Jalali A",
+          "campbelltown": false
+        },
+        {
+          "name": "Liew MS",
+          "campbelltown": false
+        },
+        {
+          "name": "Rainey N",
+          "campbelltown": false
+        },
+        {
+          "name": "Burge M",
+          "campbelltown": false
+        },
+        {
+          "name": "Hayes T",
+          "campbelltown": false
+        },
+        {
+          "name": "Tebbutt NC",
+          "campbelltown": false
+        },
+        {
+          "name": "McLachlan SA",
+          "campbelltown": false
+        },
+        {
+          "name": "Mandaliya H",
+          "campbelltown": false
+        },
+        {
+          "name": "Sutherland S",
+          "campbelltown": false
+        },
+        {
+          "name": "Wong SF",
+          "campbelltown": false
+        },
+        {
+          "name": "Lim SH",
+          "campbelltown": true
+        },
+        {
+          "name": "Nott L",
+          "campbelltown": false
+        },
+        {
+          "name": "Saqib A",
+          "campbelltown": false
+        },
+        {
+          "name": "van Bavel J",
+          "campbelltown": false
+        },
+        {
+          "name": "Bowers E",
+          "campbelltown": false
+        },
+        {
+          "name": "Johns J",
+          "campbelltown": false
+        },
+        {
+          "name": "Gibbs P",
+          "campbelltown": false
+        }
+      ],
+      "campbelltownLed": false,
+      "departments": [
+        "Medical Oncology"
+      ],
+      "keywords": [
+        "Advanced Colorectal Cancer",
+        "Deficient Mismatch Repair",
+        "Immunotherapy",
+        "Real-world data",
+        "Registry data",
+        "biomarker-directed therapy"
+      ],
+      "abstract": "INTRODUCTION: The 5-year follow-up results of KEYNOTE-177 established pembrolizumab as a standard first-line (1L) treatment for deficient mismatch repair (dMMR) metastatic colorectal cancer (mCRC), demonstrating improved response rates, progression-free survival (PFS), and tolerability over chemotherapy. Pembrolizumab became available as a 1L option in Australia following government reimbursement in August 2021. Real-world treatment patterns and outcomes in Australia since then have not previously been reported. PATIENTS AND METHODS: Patients with dMMR mCRC diagnosed from August 1, 2021 to May 30, 2025, were analyzed using data from Treatment of Recurrent and Advanced Colorectal Cancer (TRACC) and TRACC-SELECT, Australian multi-site prospective registries. Clinicopathologic characteristics, treatment patterns, and outcomes were examined. Survival outcomes for 1L pembrolizumab-treated patients were analyzed using Kaplan-Meier. RESULTS: From 36 sites, 120 dMMR mCRC patients were identified; 109 (91%) received systemic treatment. 1L treatment included pembrolizumab (n = 103, 94%), clinical trial enrolment (n = 4, 4%), and chemotherapy (n = 2, 2%). Among pembrolizumab-treated…"
     },
     {
       "pmid": "42820864",
@@ -2008,6 +2124,185 @@
       "abstract": "INTRODUCTION: Garadacimab, an anti-factor 12α monoclonal antibody, has been shown to be an efficacious treatment for hereditary angioedema (HAE) with an acceptable safety profile. It has recently been Pharmaceutical Benefits Scheme (PBS)-listed in Australia for patients ≥12 yrs old who experience ≥12 attacks over 6 months or who switch from other long-term prophylactic treatments (LTPs). This audit summarises early clinical experience in patients switching to garadacimab from other LTPs or transitioning from treatment with \"on-demand\" therapies only. METHOD: All patients described have given consent for de-identified data to be used. Prior treatments, attack rates in the three months prior to switching, time on garadacimab, reason for switching, and Angioedema Control Test (AECT) after three months are presented. RESULTS: 13 HAE patients (12 type 1; 4 females) are described; 10 commenced garadacimab through an early-access programme, switching for reasons of convenience or because current treatment was not controlling attacks; three received garadacimab on the Vanguard Open Label Extension (OLE) study, receiving treatment for five years. Using the AECT, a score of ≥10 is…"
     },
     {
+      "pmid": "42823273",
+      "doi": "10.1016/j.carrev.2026.09.013",
+      "title": "Editorial: Paclitaxel or sirolimus for in-stent restenosis? What a cross-trial comparison teaches the American operators.",
+      "journal": "Cardiovascular revascularization medicine : including molecular interventions",
+      "journalAbbrev": "Cardiovasc Revasc Med",
+      "year": 2026,
+      "month": 11,
+      "authors": [
+        {
+          "name": "Cortese B",
+          "campbelltown": false
+        },
+        {
+          "name": "Kurup R",
+          "campbelltown": true
+        }
+      ],
+      "campbelltownLed": true,
+      "departments": [
+        "Cardiology"
+      ],
+      "keywords": [],
+      "abstract": ""
+    },
+    {
+      "pmid": "42457595",
+      "doi": "10.1111/ans.70865",
+      "title": "Complementary Front Doors, Shared Back Door: Integrating Blood-Based CRC Screening Without Overwhelming Colonoscopy-By Far North and Online Colorectal Alliance (FNOCA).",
+      "journal": "ANZ journal of surgery",
+      "journalAbbrev": "ANZ J Surg",
+      "year": 2026,
+      "month": 11,
+      "authors": [
+        {
+          "name": "Bhorat N",
+          "campbelltown": false
+        },
+        {
+          "name": "Cattanach D",
+          "campbelltown": false
+        },
+        {
+          "name": "Chen M",
+          "campbelltown": false
+        },
+        {
+          "name": "Cheong J",
+          "campbelltown": false
+        },
+        {
+          "name": "Chiam HC",
+          "campbelltown": false
+        },
+        {
+          "name": "Flynn J",
+          "campbelltown": false
+        },
+        {
+          "name": "Hamilton R",
+          "campbelltown": true
+        },
+        {
+          "name": "Joy H",
+          "campbelltown": false
+        },
+        {
+          "name": "Knox R",
+          "campbelltown": false
+        },
+        {
+          "name": "Lamparelli M",
+          "campbelltown": false
+        },
+        {
+          "name": "Mackrill D",
+          "campbelltown": false
+        },
+        {
+          "name": "Naidoo M",
+          "campbelltown": false
+        },
+        {
+          "name": "Prinsloo P",
+          "campbelltown": false
+        },
+        {
+          "name": "Ruggerio B",
+          "campbelltown": false
+        },
+        {
+          "name": "Smith N",
+          "campbelltown": false
+        }
+      ],
+      "campbelltownLed": false,
+      "departments": [
+        "Surgery"
+      ],
+      "keywords": [],
+      "abstract": ""
+    },
+    {
+      "pmid": "42498690",
+      "doi": "10.1111/ans.70885",
+      "title": "The Vanishing Pouch: Planned Centralisation of Ileal Pouch-Anal Anastomosis for Ulcerative Colitis in Australia-A Regional Consensus Perspective.",
+      "journal": "ANZ journal of surgery",
+      "journalAbbrev": "ANZ J Surg",
+      "year": 2026,
+      "month": 11,
+      "authors": [
+        {
+          "name": "Bhorat N",
+          "campbelltown": false
+        },
+        {
+          "name": "Cattanach D",
+          "campbelltown": false
+        },
+        {
+          "name": "Chen M",
+          "campbelltown": false
+        },
+        {
+          "name": "Cheong J",
+          "campbelltown": false
+        },
+        {
+          "name": "Chiam HC",
+          "campbelltown": false
+        },
+        {
+          "name": "Flynn J",
+          "campbelltown": false
+        },
+        {
+          "name": "Hamilton R",
+          "campbelltown": true
+        },
+        {
+          "name": "Joy H",
+          "campbelltown": false
+        },
+        {
+          "name": "Knox R",
+          "campbelltown": false
+        },
+        {
+          "name": "Lamparelli M",
+          "campbelltown": false
+        },
+        {
+          "name": "Mackrill D",
+          "campbelltown": false
+        },
+        {
+          "name": "Naidoo M",
+          "campbelltown": false
+        },
+        {
+          "name": "Prinsloo P",
+          "campbelltown": false
+        },
+        {
+          "name": "Ruggiero B",
+          "campbelltown": false
+        },
+        {
+          "name": "Smith N",
+          "campbelltown": false
+        }
+      ],
+      "campbelltownLed": false,
+      "departments": [
+        "Surgery"
+      ],
+      "keywords": [],
+      "abstract": ""
+    },
+    {
       "pmid": "42386477",
       "doi": "10.1016/j.alit.2026.05.003",
       "title": "Sustained clinical remission and relapse of severe eosinophilic asthma following long-term mepolizumab treatment.",
@@ -3480,31 +3775,6 @@
       "abstract": "OBJECTIVES: Inaccurate lesion length assessment can lead to adverse clinical outcomes after percutaneous coronary intervention (PCI). Robotic-assisted PCI (R-PCI) may provide more accurate lesion assessment. The authors aimed to compare the accuracy of visual, robotic, and intracoronary imaging-derived lesion length assessment. METHODS: Sixty-three patients (69 lesions) who underwent R-PCI using the CorPath GRX (Siemens Healthineers) system were analyzed. The operator provided a visual estimate of lesion length, which was compared to the measurement using the robotic system. In cases in which intracoronary imaging (ICI) was performed (n=21), the visual and robotic estimates were compared against the ICI measurements, which were considered the gold standard. RESULTS: The median visual length measurement was 23.0 mm (IQR: 18.0-28.0) and the median robotic visual length measurement was 24.0 mm (IQR: 18.7-33.0 mm). In only 10.1% of lesions did the visual and robotic estimates agree. In 66.7% of the lesions, the visual estimate was shorter than the robotic measurement, whereas the visual estimate was longer than the robotic measurement in 23.2% of lesions. Using a threshold of greater…"
     },
     {
-      "pmid": "42823273",
-      "doi": "10.1016/j.carrev.2026.09.013",
-      "title": "Editorial: Paclitaxel or sirolimus for in-stent restenosis? What a cross-trial comparison teaches the American operators.",
-      "journal": "Cardiovascular revascularization medicine : including molecular interventions",
-      "journalAbbrev": "Cardiovasc Revasc Med",
-      "year": 2026,
-      "month": 9,
-      "authors": [
-        {
-          "name": "Cortese B",
-          "campbelltown": false
-        },
-        {
-          "name": "Kurup R",
-          "campbelltown": true
-        }
-      ],
-      "campbelltownLed": true,
-      "departments": [
-        "Cardiology"
-      ],
-      "keywords": [],
-      "abstract": ""
-    },
-    {
       "pmid": "42866825",
       "doi": "10.21037/tau-2026-0603",
       "title": "Filling the information gap: a validated comparison of ChatGPT, Gemini, and Claude for penile cancer patient education.",
@@ -3546,122 +3816,6 @@
         "patient education"
       ],
       "abstract": "BACKGROUND: ChatGPT, Gemini, and Claude are three large language models (LLMs) increasingly consulted by patients researching a new cancer diagnosis. Penile cancer is rare, stigmatised, and dominated by decisions around organ preservation and sexual function, which makes the quality of patient-facing information particularly consequential. The aim of this study was to assess the quality of responses generated by these LLMs to patient-oriented questions on penile cancer. METHODS: Fourteen questions reflecting common patient information needs were adapted from established educational resources and refined by senior urology consultant review. Each query was presented to ChatGPT, Gemini, and Claude using an identical patient-centred prompt. Responses (n=42) were anonymised and randomly ordered before being independently reviewed in a consensus meeting by a urology panel using the Quality Analysis of Medical Artificial Intelligence (QAMAI) framework. Comparative analysis used the Friedman test with Bonferroni-corrected pairwise Wilcoxon signed-rank testing. RESULTS: Mean total QAMAI scores were 22.7 for ChatGPT (median, 23; range, 17 to 25), 22.6 for Claude (median, 23; range, 18 to…"
-    },
-    {
-      "pmid": "42988678",
-      "doi": "10.1016/j.clcc.2026.09.003",
-      "title": "Real-World Treatment and Outcomes for Patients With Deficient Mismatch Repair Metastatic Colorectal Cancer Following Pembrolizumab Availability in Australia.",
-      "journal": "Clinical colorectal cancer",
-      "journalAbbrev": "Clin Colorectal Cancer",
-      "year": 2026,
-      "month": 9,
-      "authors": [
-        {
-          "name": "Kim GY",
-          "campbelltown": false
-        },
-        {
-          "name": "Wong V",
-          "campbelltown": false
-        },
-        {
-          "name": "Loft M",
-          "campbelltown": false
-        },
-        {
-          "name": "Lee B",
-          "campbelltown": false
-        },
-        {
-          "name": "Wong R",
-          "campbelltown": false
-        },
-        {
-          "name": "Chong G",
-          "campbelltown": false
-        },
-        {
-          "name": "Jalali A",
-          "campbelltown": false
-        },
-        {
-          "name": "Liew MS",
-          "campbelltown": false
-        },
-        {
-          "name": "Rainey N",
-          "campbelltown": false
-        },
-        {
-          "name": "Burge M",
-          "campbelltown": false
-        },
-        {
-          "name": "Hayes T",
-          "campbelltown": false
-        },
-        {
-          "name": "Tebbutt NC",
-          "campbelltown": false
-        },
-        {
-          "name": "McLachlan SA",
-          "campbelltown": false
-        },
-        {
-          "name": "Mandaliya H",
-          "campbelltown": false
-        },
-        {
-          "name": "Sutherland S",
-          "campbelltown": false
-        },
-        {
-          "name": "Wong SF",
-          "campbelltown": false
-        },
-        {
-          "name": "Lim SH",
-          "campbelltown": true
-        },
-        {
-          "name": "Nott L",
-          "campbelltown": false
-        },
-        {
-          "name": "Saqib A",
-          "campbelltown": false
-        },
-        {
-          "name": "van Bavel J",
-          "campbelltown": false
-        },
-        {
-          "name": "Bowers E",
-          "campbelltown": false
-        },
-        {
-          "name": "Johns J",
-          "campbelltown": false
-        },
-        {
-          "name": "Gibbs P",
-          "campbelltown": false
-        }
-      ],
-      "campbelltownLed": false,
-      "departments": [
-        "Medical Oncology"
-      ],
-      "keywords": [
-        "Advanced Colorectal Cancer",
-        "Deficient Mismatch Repair",
-        "Immunotherapy",
-        "Real-world data",
-        "Registry data",
-        "biomarker-directed therapy"
-      ],
-      "abstract": "INTRODUCTION: The 5-year follow-up results of KEYNOTE-177 established pembrolizumab as a standard first-line (1L) treatment for deficient mismatch repair (dMMR) metastatic colorectal cancer (mCRC), demonstrating improved response rates, progression-free survival (PFS), and tolerability over chemotherapy. Pembrolizumab became available as a 1L option in Australia following government reimbursement in August 2021. Real-world treatment patterns and outcomes in Australia since then have not previously been reported. PATIENTS AND METHODS: Patients with dMMR mCRC diagnosed from August 1, 2021 to May 30, 2025, were analyzed using data from Treatment of Recurrent and Advanced Colorectal Cancer (TRACC) and TRACC-SELECT, Australian multi-site prospective registries. Clinicopathologic characteristics, treatment patterns, and outcomes were examined. Survival outcomes for 1L pembrolizumab-treated patients were analyzed using Kaplan-Meier. RESULTS: From 36 sites, 120 dMMR mCRC patients were identified; 109 (91%) received systemic treatment. 1L treatment included pembrolizumab (n = 103, 94%), clinical trial enrolment (n = 4, 4%), and chemotherapy (n = 2, 2%). Among pembrolizumab-treated…"
     },
     {
       "pmid": "42201836",
@@ -6256,83 +6410,6 @@
       "abstract": "BACKGROUND: Cardiopulmonary exercise testing (CPX) provides objective assessment of integrative physiological function and is recommended in international guidelines for the investigation of unexplained dyspnea and exercise intolerance. Despite its clinical value, the implementation of CPX is variable worldwide. No previous studies have described CPX practices in Australia and New Zealand. METHODS: A cross-sectional online survey of health professionals involved in CPX delivery was conducted between May 2023 and September 2024. Laboratories were identified using professional society lists and hospital websites. The 29-question survey explored staffing, training, protocols, and test application. Descriptive analyses were used to summarize closed- and open-ended responses. RESULTS: Fifty-five laboratories completed the survey, of 71 approached. Most services were based in public hospital respiratory departments and used cycle ergometry with individualized ramp protocols. Cardiopulmonary exercise testing was most commonly used for unexplained breathlessness, perioperative assessment, and functional evaluation. One-third of services used fixed work rate protocols, and 62% of…"
     },
     {
-      "pmid": "42457595",
-      "doi": "10.1111/ans.70865",
-      "title": "Complementary Front Doors, Shared Back Door: Integrating Blood-Based CRC Screening Without Overwhelming Colonoscopy-By Far North and Online Colorectal Alliance (FNOCA).",
-      "journal": "ANZ journal of surgery",
-      "journalAbbrev": "ANZ J Surg",
-      "year": 2026,
-      "month": 7,
-      "authors": [
-        {
-          "name": "Bhorat N",
-          "campbelltown": false
-        },
-        {
-          "name": "Cattanach D",
-          "campbelltown": false
-        },
-        {
-          "name": "Chen M",
-          "campbelltown": false
-        },
-        {
-          "name": "Cheong J",
-          "campbelltown": false
-        },
-        {
-          "name": "Chiam HC",
-          "campbelltown": false
-        },
-        {
-          "name": "Flynn J",
-          "campbelltown": false
-        },
-        {
-          "name": "Hamilton R",
-          "campbelltown": true
-        },
-        {
-          "name": "Joy H",
-          "campbelltown": false
-        },
-        {
-          "name": "Knox R",
-          "campbelltown": false
-        },
-        {
-          "name": "Lamparelli M",
-          "campbelltown": false
-        },
-        {
-          "name": "Mackrill D",
-          "campbelltown": false
-        },
-        {
-          "name": "Naidoo M",
-          "campbelltown": false
-        },
-        {
-          "name": "Prinsloo P",
-          "campbelltown": false
-        },
-        {
-          "name": "Ruggerio B",
-          "campbelltown": false
-        },
-        {
-          "name": "Smith N",
-          "campbelltown": false
-        }
-      ],
-      "campbelltownLed": false,
-      "departments": [
-        "Surgery"
-      ],
-      "keywords": [],
-      "abstract": ""
-    },
-    {
       "pmid": "42434056",
       "doi": "10.1093/jscr/rjag569",
       "title": "Keystone Design Perforator Island Flap for the treatment of recurrent pilonidal disease.",
@@ -6628,83 +6705,6 @@
       ],
       "keywords": [],
       "abstract": "BACKGROUND: Robotic-assisted percutaneous coronary intervention (R-PCI) allows precise control of percutaneous coronary intervention (PCI) equipment with the operator in a radiation-shielded cockpit. AIMS: We aimed to address the lack of randomised studies investigating this emerging technology. METHODS: In this single-centre, randomised controlled trial, patients with symptomatic coronary disease underwent either R-PCI or manual PCI (M-PCI). The primary endpoint was patient radiation exposure. Secondary outcomes included radiation exposure to the medical team, overall subjective workload, and other procedural characteristics. RESULTS: A total of 148 patients were randomised (72 R-PCI, 76 M-PCI), with a median age of 63.2 years (interquartile range [IQR] 55.5-69.5), and 82.4% were male. In the intention-to-treat analysis, R-PCI numerically reduced patient radiation exposure (230.7 microsieverts [μSv; IQR 104.0-443.7] vs 261.4 µSv [IQR 136.5-531.2]; p=0.14). This reduction became statistically significant in the as-treated analysis (218.5 µSv [IQR 100.0-375.3] vs 264.7 µSv [IQR 136.3-534.8]; p=0.03). R-PCI significantly reduced operator radiation exposure (0.1 µSv [IQR 0.1-0.3] vs…"
-    },
-    {
-      "pmid": "42498690",
-      "doi": "10.1111/ans.70885",
-      "title": "The Vanishing Pouch: Planned Centralisation of Ileal Pouch-Anal Anastomosis for Ulcerative Colitis in Australia-A Regional Consensus Perspective.",
-      "journal": "ANZ journal of surgery",
-      "journalAbbrev": "ANZ J Surg",
-      "year": 2026,
-      "month": 7,
-      "authors": [
-        {
-          "name": "Bhorat N",
-          "campbelltown": false
-        },
-        {
-          "name": "Cattanach D",
-          "campbelltown": false
-        },
-        {
-          "name": "Chen M",
-          "campbelltown": false
-        },
-        {
-          "name": "Cheong J",
-          "campbelltown": false
-        },
-        {
-          "name": "Chiam HC",
-          "campbelltown": false
-        },
-        {
-          "name": "Flynn J",
-          "campbelltown": false
-        },
-        {
-          "name": "Hamilton R",
-          "campbelltown": true
-        },
-        {
-          "name": "Joy H",
-          "campbelltown": false
-        },
-        {
-          "name": "Knox R",
-          "campbelltown": false
-        },
-        {
-          "name": "Lamparelli M",
-          "campbelltown": false
-        },
-        {
-          "name": "Mackrill D",
-          "campbelltown": false
-        },
-        {
-          "name": "Naidoo M",
-          "campbelltown": false
-        },
-        {
-          "name": "Prinsloo P",
-          "campbelltown": false
-        },
-        {
-          "name": "Ruggiero B",
-          "campbelltown": false
-        },
-        {
-          "name": "Smith N",
-          "campbelltown": false
-        }
-      ],
-      "campbelltownLed": false,
-      "departments": [
-        "Surgery"
-      ],
-      "keywords": [],
-      "abstract": ""
     },
     {
       "pmid": "42538565",

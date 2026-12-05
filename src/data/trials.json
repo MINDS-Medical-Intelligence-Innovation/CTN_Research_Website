@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T04:22:47.138Z",
+  "generated": "2026-12-05T03:55:49.445Z",
   "source": "clinicaltrials.gov",
   "items": [
     {
@@ -133,6 +133,19 @@
       "lastUpdate": "2026-07-27"
     },
     {
+      "nctId": "NCT05702034",
+      "title": "A Study of Milvexian in Participants After an Acute Ischemic Stroke or High-Risk Transient Ischemic Attack- LIBREXIA-STROKE",
+      "status": "COMPLETED",
+      "phase": "PHASE3",
+      "conditions": [
+        "Ischemic Stroke; Ischemic Attack, Transient"
+      ],
+      "facility": "Campbelltown Hospital",
+      "url": "https://clinicaltrials.gov/study/NCT05702034",
+      "briefSummary": "The purpose of this study is to evaluate whether milvexian compared to placebo reduce the risk of recurrent ischemic stroke.",
+      "lastUpdate": "2026-12-01"
+    },
+    {
       "nctId": "NCT07789015",
       "title": "A Study to Understand How Nerandomilast Works in People With Active Idiopathic Inflammatory Myopathies",
       "status": "NOT_YET_RECRUITING",
@@ -263,19 +276,6 @@
       "url": "https://clinicaltrials.gov/study/NCT05752279",
       "briefSummary": "The goal of this blinded, cluster cross-over, randomised controlled trial is to determine whether fluid therapy with Plasma-Lyte® 148 increases the number of days alive and days out of hospital to day-28 compared to 0.9% sodium chloride ('0.9% saline') in critically ill patients presenting to the Emergency Department (ED) and deemed to require admission to a critical care area (ICU, HDU) with moderate to severe diabetic ketoacidosis (DKA).",
       "lastUpdate": "2026-10-05"
-    },
-    {
-      "nctId": "NCT05702034",
-      "title": "A Study of Milvexian in Participants After an Acute Ischemic Stroke or High-Risk Transient Ischemic Attack- LIBREXIA-STROKE",
-      "status": "ACTIVE_NOT_RECRUITING",
-      "phase": "PHASE3",
-      "conditions": [
-        "Ischemic Stroke; Ischemic Attack, Transient"
-      ],
-      "facility": "Campbelltown Hospital",
-      "url": "https://clinicaltrials.gov/study/NCT05702034",
-      "briefSummary": "The purpose of this study is to evaluate whether milvexian compared to placebo reduce the risk of recurrent ischemic stroke.",
-      "lastUpdate": "2026-09-25"
     },
     {
       "nctId": "NCT04624204",
@@ -639,7 +639,7 @@
     {
       "nctId": "NCT05202509",
       "title": "Cardiovascular Outcome Study to Evaluate the Effect of Obicetrapib in Patients With Cardiovascular Disease",
-      "status": "ACTIVE_NOT_RECRUITING",
+      "status": "UNKNOWN",
       "phase": "PHASE3",
       "conditions": [
         "Atherosclerotic Cardiovascular Disease"
