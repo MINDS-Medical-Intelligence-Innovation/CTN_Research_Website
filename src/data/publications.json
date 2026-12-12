@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T03:55:48.865Z",
+  "generated": "2026-12-12T12:00:34.029Z",
   "source": "pubmed",
   "items": [
     {
@@ -1181,13 +1181,13 @@
       "campbelltownLed": false,
       "departments": [],
       "keywords": [
-        "Biologics",
-        "Cost-effective",
-        "Food Allergy",
-        "Health Economics",
-        "Immunotherapy"
+        "biologics",
+        "cost-effective",
+        "health economics",
+        "immunotherapy",
+        "peanut allergy"
       ],
-      "abstract": "BACKGROUND: The use of immunotherapy and biologics has garnered increased interest as a potential treatment option for managing peanut allergy. OBJECTIVE: To systematically review cost-effectiveness in immunotherapy and biologics in peanut allergy management. METHODS: A literature search was applied to biomedical and health economics databases, including MEDLINE (via Ovid), Embase (via Ovid), PubMed and Cochrane Library, Web of Science, HTA Database, NHS Economic Evaluation Database, EconLit, Scopus, and several grey literature sources. Cost-effectiveness measures including costs, quality-adjusted life years and incremental cost-effectiveness ratios were extracted from the included studies, and the reporting quality of studies was assessed using the CHEERS checklist. Methodology and outcomes of studies were discussed through a narrative synthesis. RESULTS: Eight economic analyses were included. Non-commercial peanut oral immunotherapy was dominant compared to no treatment, while commercially available products and biologics such as omalizumab were generally not cost-effective compared to no treatment. Sensitivity analyses highlighted the impact of health state utility (HSU) and…"
+      "abstract": "OBJECTIVES: The use of immunotherapy and biologics has garnered increased interest as a potential treatment option for managing peanut allergy. This study aimed to systematically review the cost-effectiveness of immunotherapy and biologics in peanut allergy management. METHODS: A literature search was applied to biomedical and health economics databases, including MEDLINE (via Ovid), Embase (via Ovid), PubMed, and Cochrane Library, Web of Science, Health Technology Assessment Database, NHS Economic Evaluation Database, EconLit, Scopus, and several gray literature sources. Cost-effectiveness measures, including costs, quality-adjusted life-years, and incremental cost-effectiveness ratios, were extracted from the included studies, and the reporting quality of the studies was assessed using the Consolidated Health Economic Evaluation Reporting Standards checklist. The methodology and outcomes of the studies were discussed through a narrative synthesis. RESULTS: Eight economic analyses were included. Noncommercial peanut oral immunotherapy was dominant compared with no treatment, whereas commercially available products and biologics, such as omalizumab, were generally not…"
     },
     {
       "pmid": "42983570",
@@ -2301,6 +2301,49 @@
       ],
       "keywords": [],
       "abstract": ""
+    },
+    {
+      "pmid": "43151255",
+      "doi": "10.21037/tau-2026-0790",
+      "title": "A second opinion from AI: a validated comparison of ChatGPT, Gemini, and Claude for men newly diagnosed with prostate cancer.",
+      "journal": "Translational andrology and urology",
+      "journalAbbrev": "Transl Androl Urol",
+      "year": 2026,
+      "month": 11,
+      "authors": [
+        {
+          "name": "Yang J",
+          "campbelltown": true
+        },
+        {
+          "name": "Bushati Y",
+          "campbelltown": true
+        },
+        {
+          "name": "Lorger S",
+          "campbelltown": true
+        },
+        {
+          "name": "Saad J",
+          "campbelltown": true
+        },
+        {
+          "name": "Rathore P",
+          "campbelltown": true
+        }
+      ],
+      "campbelltownLed": true,
+      "departments": [
+        "Urology"
+      ],
+      "keywords": [
+        "Prostate cancer",
+        "artificial intelligence (AI)",
+        "large language models (LLMs)",
+        "patient education",
+        "shared decision-making"
+      ],
+      "abstract": "BACKGROUND: Patients newly diagnosed with prostate cancer, and the trainees who will later counsel them, increasingly consult large language models (LLMs) for health information. Because early management is governed by preference-sensitive treatment choices rather than urgency, the quality, readability, and provenance of this initial information are particularly important. We compared three widely used LLMs using a validated quality instrument, classified the nature of their shortcomings, and examined whether the highest-scoring model was also the most readable. METHODS: Fifteen patient-oriented prostate cancer questions across five domains were submitted on a single day to the free tiers of ChatGPT (OpenAI), Gemini (Google) and Claude (Anthropic) using a single standardised patient prompt. The 45 anonymised, randomly ordered responses were scored at a consensus meeting using the Quality Analysis of Medical Artificial Intelligence (QAMAI) tool. The four raters first recorded independent scores, which were used to assess inter-rater reliability with intraclass correlation coefficients (ICCs) and Krippendorff's α. Alongside comparative scoring (Friedman test with…"
     },
     {
       "pmid": "42386477",
