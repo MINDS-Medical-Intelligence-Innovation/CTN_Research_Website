@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T12:00:34.029Z",
+  "generated": "2026-12-19T01:45:59.602Z",
   "source": "pubmed",
   "items": [
     {
@@ -351,6 +351,160 @@
         "biomarker-directed therapy"
       ],
       "abstract": "INTRODUCTION: The 5-year follow-up results of KEYNOTE-177 established pembrolizumab as a standard first-line (1L) treatment for deficient mismatch repair (dMMR) metastatic colorectal cancer (mCRC), demonstrating improved response rates, progression-free survival (PFS), and tolerability over chemotherapy. Pembrolizumab became available as a 1L option in Australia following government reimbursement in August 2021. Real-world treatment patterns and outcomes in Australia since then have not previously been reported. PATIENTS AND METHODS: Patients with dMMR mCRC diagnosed from August 1, 2021 to May 30, 2025, were analyzed using data from Treatment of Recurrent and Advanced Colorectal Cancer (TRACC) and TRACC-SELECT, Australian multi-site prospective registries. Clinicopathologic characteristics, treatment patterns, and outcomes were examined. Survival outcomes for 1L pembrolizumab-treated patients were analyzed using Kaplan-Meier. RESULTS: From 36 sites, 120 dMMR mCRC patients were identified; 109 (91%) received systemic treatment. 1L treatment included pembrolizumab (n = 103, 94%), clinical trial enrolment (n = 4, 4%), and chemotherapy (n = 2, 2%). Among pembrolizumab-treated…"
+    },
+    {
+      "pmid": "43209502",
+      "doi": "10.1111/ajco.70319",
+      "title": "Australian Healthcare Providers' Attitudes Toward Smoking Cessation in Cancer Care: A Multi-Method Study Using the COM-B Model.",
+      "journal": "Asia-Pacific journal of clinical oncology",
+      "journalAbbrev": "Asia Pac J Clin Oncol",
+      "year": 2026,
+      "month": 12,
+      "authors": [
+        {
+          "name": "McEnallay MT",
+          "campbelltown": false
+        },
+        {
+          "name": "Young AL",
+          "campbelltown": false
+        },
+        {
+          "name": "Thawal V",
+          "campbelltown": false
+        },
+        {
+          "name": "Chadha N",
+          "campbelltown": false
+        },
+        {
+          "name": "Day F",
+          "campbelltown": false
+        },
+        {
+          "name": "Vinod SK",
+          "campbelltown": false
+        },
+        {
+          "name": "Stone E",
+          "campbelltown": false
+        },
+        {
+          "name": "Morris S",
+          "campbelltown": false
+        },
+        {
+          "name": "Stefanovska E",
+          "campbelltown": false
+        },
+        {
+          "name": "Devitt B",
+          "campbelltown": false
+        },
+        {
+          "name": "Yip PY",
+          "campbelltown": true
+        },
+        {
+          "name": "Kukard C",
+          "campbelltown": false
+        },
+        {
+          "name": "Wright G",
+          "campbelltown": false
+        },
+        {
+          "name": "Hofman A",
+          "campbelltown": false
+        },
+        {
+          "name": "Krasovitsky M",
+          "campbelltown": false
+        },
+        {
+          "name": "Sareen H",
+          "campbelltown": false
+        },
+        {
+          "name": "McLennan J",
+          "campbelltown": false
+        },
+        {
+          "name": "Rubio C",
+          "campbelltown": false
+        },
+        {
+          "name": "Smith A",
+          "campbelltown": false
+        },
+        {
+          "name": "Donnelly J",
+          "campbelltown": false
+        },
+        {
+          "name": "Paul CL",
+          "campbelltown": false
+        }
+      ],
+      "campbelltownLed": false,
+      "departments": [
+        "Macarthur Cancer Therapy Centre"
+      ],
+      "keywords": [
+        "COM‐B",
+        "behavior change",
+        "implementation science",
+        "oncology healthcare professionals",
+        "smoking cessation"
+      ],
+      "abstract": "BACKGROUND: Addressing smoking as a component of cancer care is integral to achieving optimal outcomes for patients. However, embedding and prioritizing smoking cessation care into oncology settings remains challenging. This study aimed to (1) test the construct validity of a scale measuring oncology HCPs' attitudes (perceived capability, opportunity, and motivation) toward smoking cessation care; (2) explore factors associated with oncology HCPs' attitudes. METHODS: This study used a multi-methods cross-sectional design using an online staff survey and key informant interviews across nine oncology centers in New South Wales and Victoria, Australia. Eligible participants were HCPs from participating cancer centers who had a role in delivering healthcare to patients with cancer, for example, oncologists, physicians, nurses, and radiation therapists. A survey was author-developed and completed alongside semi-structured key informant interviews. Exploratory factor analysis was used to test survey item validity. Interview transcripts underwent deductive analysis influenced by the COM-B model. RESULTS: The survey domains of capability, opportunity, and motivation were supported…"
+    },
+    {
+      "pmid": "43203172",
+      "doi": "10.1016/j.jaccas.2026.111564",
+      "title": "Severe Mitral Regurgitation Masked by Secundum Atrial Septal Defect Presenting as Peripartum Right Heart Failure.",
+      "journal": "JACC. Case reports",
+      "journalAbbrev": "JACC Case Rep",
+      "year": 2026,
+      "month": 12,
+      "authors": [
+        {
+          "name": "Nguyen C",
+          "campbelltown": false
+        },
+        {
+          "name": "Nguyen KAT",
+          "campbelltown": false
+        },
+        {
+          "name": "Lam ARL",
+          "campbelltown": true
+        },
+        {
+          "name": "Ismail K",
+          "campbelltown": false
+        },
+        {
+          "name": "Ramachandran J",
+          "campbelltown": false
+        },
+        {
+          "name": "Pender P",
+          "campbelltown": false
+        }
+      ],
+      "campbelltownLed": false,
+      "departments": [
+        "Cardiology"
+      ],
+      "keywords": [
+        "atrial septal defect",
+        "flail mitral leaflet",
+        "mitral regurgitation",
+        "peripartum cardiology",
+        "right heart failure"
+      ],
+      "abstract": "BACKGROUND: Severe mitral regurgitation (MR) associated with secundum atrial septal defect (ASDII) is uncommon and seldom clinically significant, with no severe cases previously documented in the peripartum period. CASE SUMMARY: A 44-year-old woman presented with postpartum hemorrhage following preterm delivery, with hypotension and severe anemia. A preceding history of progressive edema prompted cardiac evaluation. Echocardiography demonstrated acute severe MR caused by a flail mitral leaflet with ruptured chordae, in the presence of an ASDII with significant left-to-right shunting. Regurgitant flow was partially decompressed into the right atrium, resulting in a predominant right heart failure phenotype. Right heart catheterization confirmed pulmonary hypertension and significant shunt physiology. Following clinical deterioration, she underwent successful mitral valve repair and ASDII closure. DISCUSSION: This case highlights how ASDII may alter the hemodynamic presentation of acute severe MR, masking classical features and delaying diagnosis. TAKE-HOME MESSAGE: Coexistent atrial septal defect may obscure severe mitral regurgitation; early echocardiography is essential."
     },
     {
       "pmid": "42820864",
@@ -1600,7 +1754,7 @@
           "campbelltown": false
         },
         {
-          "name": "Rodríguez Del Rio P",
+          "name": "Rodríguez Del Río P",
           "campbelltown": false
         },
         {
@@ -1612,7 +1766,7 @@
           "campbelltown": false
         },
         {
-          "name": "Rico Nieto P",
+          "name": "Nieto PR",
           "campbelltown": false
         },
         {
@@ -1620,7 +1774,7 @@
           "campbelltown": false
         },
         {
-          "name": "Ali Al-Nesf M",
+          "name": "Al-Nisf MA",
           "campbelltown": false
         },
         {
@@ -1628,7 +1782,7 @@
           "campbelltown": false
         },
         {
-          "name": "Bulkhi A",
+          "name": "Bulkhi AA",
           "campbelltown": false
         },
         {
@@ -1712,7 +1866,7 @@
           "campbelltown": false
         },
         {
-          "name": "Li M",
+          "name": "Li MWY",
           "campbelltown": false
         },
         {
@@ -1728,7 +1882,7 @@
           "campbelltown": false
         },
         {
-          "name": "Pozo Beltrán CF",
+          "name": "Beltrán CFP",
           "campbelltown": false
         },
         {
@@ -1764,15 +1918,15 @@
       "departments": [],
       "keywords": [
         "Allergen immunotherapy",
-        "asthma",
-        "clusters",
-        "prescription",
-        "real-life",
-        "rhinitis",
-        "subcutaneous immunotherapy",
-        "sublingual immunotherapy"
+        "Asthma",
+        "Clusters",
+        "Prescription",
+        "Real life",
+        "Rhinitis",
+        "Subcutaneous immunotherapy",
+        "Sublingual immunotherapy"
       ],
-      "abstract": "BACKGROUND: Most clinical data on allergen immunotherapy (AIT) focus on efficacy and safety, whereas limited information is available on the real-world clinical drivers guiding AIT prescribing. OBJECTIVE: To identify the main drivers influencing AIT prescribing in routine practice. METHODS: This prospective, multicenter, international observational study used a web-based survey conducted in 20 countries across 8 geographic regions. Two anonymous questionnaires were completed: one by participating physicians and one for each patient initiating subcutaneous or sublingual AIT (drops or tablets) according to local standards of care. Eligible patients had IgE-mediated respiratory allergy to pollens, house dust mite, animal dander, and/or molds. Data were collected centrally and analyzed by an independent third party using descriptive statistics and cluster analysis. RESULTS: Questionnaires were obtained from 467 physicians and 11,550 patients. Physicians were predominantly allergists with substantial experience prescribing AIT. Most patients had allergic rhinitis (97.7%), and 35.6% had allergic asthma. Disease severity, patient preferences, biological activity (extract allergenic…"
+      "abstract": "BACKGROUND: Most clinical data on allergen immunotherapy (AIT) focus on efficacy and safety, whereas limited information is available on the real-world clinical drivers guiding AIT prescribing. OBJECTIVE: To identify the main drivers influencing AIT prescribing in routine practice. METHODS: This prospective, multicenter, international observational study used a web-based survey conducted in 20 countries across 8 geographic regions. Two anonymous questionnaires were completed: one by participating physicians and the other for each patient initiating subcutaneous or sublingual AIT (drops or tablets) according to local standards of care. Eligible patients had IgE-mediated respiratory allergy to pollens, house dust mite, animal dander, and/or molds. Data were collected centrally and analyzed by an independent third party using descriptive statistics and cluster analysis. RESULTS: Questionnaires were obtained from 467 physicians and 11,550 patients. Physicians were predominantly allergists with substantial experience in prescribing AIT. Most patients had allergic rhinitis (97.7%), and 35.6% had allergic asthma. Disease severity, patient preferences, biological activity (extract…"
     },
     {
       "pmid": "43102739",
