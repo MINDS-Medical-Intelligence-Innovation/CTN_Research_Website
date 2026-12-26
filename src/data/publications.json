@@ -1,7 +1,270 @@
 {
-  "generated": "2026-12-19T01:45:59.602Z",
+  "generated": "2026-12-26T02:41:09.789Z",
   "source": "pubmed",
   "items": [
+    {
+      "pmid": "43003101",
+      "doi": "10.1016/S2665-9913(26)00312-7",
+      "title": "The IgG4ward! Foundation guidelines on the treatment of IgG4-related disease.",
+      "journal": "The Lancet. Rheumatology",
+      "journalAbbrev": "Lancet Rheumatol",
+      "year": 2027,
+      "month": 1,
+      "authors": [
+        {
+          "name": "Perugino CA",
+          "campbelltown": false
+        },
+        {
+          "name": "Alexander T",
+          "campbelltown": false
+        },
+        {
+          "name": "Baker MC",
+          "campbelltown": false
+        },
+        {
+          "name": "Brooks D",
+          "campbelltown": false
+        },
+        {
+          "name": "Carruthers MN",
+          "campbelltown": false
+        },
+        {
+          "name": "Chwalisz BK",
+          "campbelltown": false
+        },
+        {
+          "name": "Chen LYC",
+          "campbelltown": false
+        },
+        {
+          "name": "Culver EL",
+          "campbelltown": false
+        },
+        {
+          "name": "Danforth H",
+          "campbelltown": false
+        },
+        {
+          "name": "Della-Torre E",
+          "campbelltown": false
+        },
+        {
+          "name": "Dong L",
+          "campbelltown": false
+        },
+        {
+          "name": "Silva GD",
+          "campbelltown": false
+        },
+        {
+          "name": "Ebbo M",
+          "campbelltown": false
+        },
+        {
+          "name": "El-Saadany H",
+          "campbelltown": false
+        },
+        {
+          "name": "Falaki A",
+          "campbelltown": false
+        },
+        {
+          "name": "Freitag S",
+          "campbelltown": false
+        },
+        {
+          "name": "Gray ST",
+          "campbelltown": false
+        },
+        {
+          "name": "Hart PA",
+          "campbelltown": false
+        },
+        {
+          "name": "Hedgire SS",
+          "campbelltown": false
+        },
+        {
+          "name": "Hernandez-Barco Y",
+          "campbelltown": false
+        },
+        {
+          "name": "Hernández-Molina G",
+          "campbelltown": false
+        },
+        {
+          "name": "Hughes-Hallett A",
+          "campbelltown": false
+        },
+        {
+          "name": "Inoue D",
+          "campbelltown": false
+        },
+        {
+          "name": "Kambadakone AR",
+          "campbelltown": false
+        },
+        {
+          "name": "Kamisawa T",
+          "campbelltown": false
+        },
+        {
+          "name": "Karadag O",
+          "campbelltown": false
+        },
+        {
+          "name": "Katz G",
+          "campbelltown": false
+        },
+        {
+          "name": "Kawano M",
+          "campbelltown": false
+        },
+        {
+          "name": "Keat K",
+          "campbelltown": true
+        },
+        {
+          "name": "Kilian A",
+          "campbelltown": false
+        },
+        {
+          "name": "Kleger A",
+          "campbelltown": false
+        },
+        {
+          "name": "Lanzillotta M",
+          "campbelltown": false
+        },
+        {
+          "name": "Löhr JM",
+          "campbelltown": false
+        },
+        {
+          "name": "Lydston M",
+          "campbelltown": false
+        },
+        {
+          "name": "Martin-Nares E",
+          "campbelltown": false
+        },
+        {
+          "name": "Martinez-Valle F",
+          "campbelltown": false
+        },
+        {
+          "name": "Masamune A",
+          "campbelltown": false
+        },
+        {
+          "name": "Meysami A",
+          "campbelltown": false
+        },
+        {
+          "name": "Murphy P",
+          "campbelltown": false
+        },
+        {
+          "name": "Nakayamada S",
+          "campbelltown": false
+        },
+        {
+          "name": "Okazaki K",
+          "campbelltown": false
+        },
+        {
+          "name": "Park WG",
+          "campbelltown": false
+        },
+        {
+          "name": "Provencher A",
+          "campbelltown": false
+        },
+        {
+          "name": "Provencher K",
+          "campbelltown": false
+        },
+        {
+          "name": "Rebours V",
+          "campbelltown": false
+        },
+        {
+          "name": "Riddle S",
+          "campbelltown": false
+        },
+        {
+          "name": "Saeki T",
+          "campbelltown": false
+        },
+        {
+          "name": "Schleinitz N",
+          "campbelltown": false
+        },
+        {
+          "name": "Sharma A",
+          "campbelltown": false
+        },
+        {
+          "name": "Skelly K",
+          "campbelltown": false
+        },
+        {
+          "name": "Tanaka Y",
+          "campbelltown": false
+        },
+        {
+          "name": "Tomlinson JAP",
+          "campbelltown": false
+        },
+        {
+          "name": "Travers B",
+          "campbelltown": false
+        },
+        {
+          "name": "Tsuboi H",
+          "campbelltown": false
+        },
+        {
+          "name": "Uchida K",
+          "campbelltown": false
+        },
+        {
+          "name": "Umehara H",
+          "campbelltown": false
+        },
+        {
+          "name": "Vaglio A",
+          "campbelltown": false
+        },
+        {
+          "name": "Yamamoto M",
+          "campbelltown": false
+        },
+        {
+          "name": "Yoshifuji H",
+          "campbelltown": false
+        },
+        {
+          "name": "Zhang W",
+          "campbelltown": false
+        },
+        {
+          "name": "Stone JH",
+          "campbelltown": false
+        },
+        {
+          "name": "Khosroshahi A",
+          "campbelltown": false
+        }
+      ],
+      "campbelltownLed": false,
+      "departments": [],
+      "keywords": [],
+      "abstract": "IgG4-related disease is a chronic, immune-mediated, systemic condition that presents as tumour-like masses. Since publication of the last international consensus statement on the treatment of IgG4-related disease in 2015, the related literature has expanded considerably, with two phase 3, randomised, placebo-controlled trials published within the past 2 years. This foundation of evidence for treatment decisions justified new, dedicated treatment guidelines. 62 investigators-comprising 52 physicians, one medical reference librarian, eight patients, and one caregiver from 15 countries across six continents-were assembled to form a treatment guidelines group. The physicians had a broad range of specialties and patient representation spanned the full spectrum of organ involvement. The treatment guidelines group generated 183 candidate questions, which were consolidated into 40 final questions approved by the IgG4ward! Advisory Board. These questions formed the basis of a systematic literature search, led by a medical reference librarian, which informed the development of 28 treatment statements. Supporting evidence for each statement was independently graded using the 2011 Oxford…"
+    },
     {
       "pmid": "42830737",
       "doi": "10.1016/j.ccrj.2026.100219",
@@ -505,6 +768,114 @@
         "right heart failure"
       ],
       "abstract": "BACKGROUND: Severe mitral regurgitation (MR) associated with secundum atrial septal defect (ASDII) is uncommon and seldom clinically significant, with no severe cases previously documented in the peripartum period. CASE SUMMARY: A 44-year-old woman presented with postpartum hemorrhage following preterm delivery, with hypotension and severe anemia. A preceding history of progressive edema prompted cardiac evaluation. Echocardiography demonstrated acute severe MR caused by a flail mitral leaflet with ruptured chordae, in the presence of an ASDII with significant left-to-right shunting. Regurgitant flow was partially decompressed into the right atrium, resulting in a predominant right heart failure phenotype. Right heart catheterization confirmed pulmonary hypertension and significant shunt physiology. Following clinical deterioration, she underwent successful mitral valve repair and ASDII closure. DISCUSSION: This case highlights how ASDII may alter the hemodynamic presentation of acute severe MR, masking classical features and delaying diagnosis. TAKE-HOME MESSAGE: Coexistent atrial septal defect may obscure severe mitral regurgitation; early echocardiography is essential."
+    },
+    {
+      "pmid": "42764356",
+      "doi": "10.1111/ans.70958",
+      "title": "Multidisciplinary Colorectal Cancer Care in Regional Australia: A Practical Pathway.",
+      "journal": "ANZ journal of surgery",
+      "journalAbbrev": "ANZ J Surg",
+      "year": 2026,
+      "month": 12,
+      "authors": [
+        {
+          "name": "Bhorat N",
+          "campbelltown": false
+        },
+        {
+          "name": "Cattanach D",
+          "campbelltown": false
+        },
+        {
+          "name": "Chen M",
+          "campbelltown": false
+        },
+        {
+          "name": "Cheong J",
+          "campbelltown": false
+        },
+        {
+          "name": "Chiam HC",
+          "campbelltown": false
+        },
+        {
+          "name": "Flynn J",
+          "campbelltown": false
+        },
+        {
+          "name": "Hamilton R",
+          "campbelltown": true
+        },
+        {
+          "name": "Joy H",
+          "campbelltown": false
+        },
+        {
+          "name": "Knox R",
+          "campbelltown": false
+        },
+        {
+          "name": "Lamparelli M",
+          "campbelltown": false
+        },
+        {
+          "name": "Mackrill D",
+          "campbelltown": false
+        },
+        {
+          "name": "Naidoo M",
+          "campbelltown": false
+        },
+        {
+          "name": "Prinsloo P",
+          "campbelltown": false
+        },
+        {
+          "name": "Ruggiero B",
+          "campbelltown": false
+        },
+        {
+          "name": "Smith N",
+          "campbelltown": false
+        }
+      ],
+      "campbelltownLed": false,
+      "departments": [
+        "Surgery"
+      ],
+      "keywords": [],
+      "abstract": ""
+    },
+    {
+      "pmid": "43216992",
+      "doi": "10.1111/ans.71134",
+      "title": "Safety and Feasibility of a Day-Only Thyroidectomy and Parathyroidectomy Protocol: An Australian Cohort Study.",
+      "journal": "ANZ journal of surgery",
+      "journalAbbrev": "ANZ J Surg",
+      "year": 2026,
+      "month": 12,
+      "authors": [
+        {
+          "name": "Shiva Rudraiah A",
+          "campbelltown": false
+        },
+        {
+          "name": "Hariswamy S",
+          "campbelltown": true
+        },
+        {
+          "name": "Lau WYA",
+          "campbelltown": true
+        },
+        {
+          "name": "Abraham E",
+          "campbelltown": true
+        }
+      ],
+      "campbelltownLed": true,
+      "departments": [],
+      "keywords": [],
+      "abstract": "BACKGROUND: Same day discharge (SDD) following thyroid and parathyroid surgery has gained increasing international acceptance; however, Australian experience remains limited. This study evaluated the safety and feasibility of a conservative SDD protocol implemented within an Australian public hospital. METHODS: A retrospective analysis of prospectively collected data was performed for patients undergoing hemithyroidectomy or parathyroidectomy under a structured SDD pathway at Campbelltown Hospital between 1 May 2023 and 1 May 2026. Eligibility was determined using strict multidisciplinary criteria across surgical, anaesthetic and social domains. All patients underwent a minimum of 8 h of postoperative observation prior to discharge consideration. RESULTS: Fifty-one patients were enrolled in the SDD pathway, representing approximately 15% of all endocrine operations performed during the study period. The cohort comprised 35 hemithyroidectomies, 15 focused parathyroidectomies and 1 bilateral parathyroid exploration. Thirty-seven patients (72.5%) were successfully discharged on the same day without readmission, reoperation or mortality. Six patients required overnight admission…"
     },
     {
       "pmid": "42820864",
@@ -1476,269 +1847,6 @@
       "departments": [],
       "keywords": [],
       "abstract": "INTRODUCTION: There is a lack of consensus on the eligibility thresholds and technical standards of minimally invasive axillary staging techniques including targeted axillary dissection (TAD), marked lymph node biopsy (MLNB) and sentinel lymph node biopsy (SLNB) in node-positive breast cancer responding to neoadjuvant chemotherapy (NAC). METHODS: Consultant breast surgical oncologists from OECD countries were invited to participate. Statements developed from the literature, guidelines, and steering-committee were distributed to the panellists and consensus was investigated (≥70% agreement). Latent class analysis investigated the association between surgeon characteristics and axillary de-escalation. RESULTS: Of 574 surgeons (97.7% with access to axillary marking/localisation), 471 (82.1%) completed Round 2. The preferred axillary approach in cN1 (82.5% agreement) and cN2a (77.4%) patients converting to ycN0 was TAD, in preference to MLNB or SLNB. Eligibility for TAD was agreed for three or fewer involved nodes pre-NAC (84.1%) but was not agreed for four or more nodes (40.1%). Consensus supported marking only a single pathological node (≥78%), before NAC (93.8%), with localisation…"
-    },
-    {
-      "pmid": "43003101",
-      "doi": "10.1016/S2665-9913(26)00312-7",
-      "title": "The IgG4ward! Foundation guidelines on the treatment of IgG4-related disease.",
-      "journal": "The Lancet. Rheumatology",
-      "journalAbbrev": "Lancet Rheumatol",
-      "year": 2026,
-      "month": 11,
-      "authors": [
-        {
-          "name": "Perugino CA",
-          "campbelltown": false
-        },
-        {
-          "name": "Alexander T",
-          "campbelltown": false
-        },
-        {
-          "name": "Baker MC",
-          "campbelltown": false
-        },
-        {
-          "name": "Brooks D",
-          "campbelltown": false
-        },
-        {
-          "name": "Carruthers MN",
-          "campbelltown": false
-        },
-        {
-          "name": "Chwalisz BK",
-          "campbelltown": false
-        },
-        {
-          "name": "Chen LYC",
-          "campbelltown": false
-        },
-        {
-          "name": "Culver EL",
-          "campbelltown": false
-        },
-        {
-          "name": "Danforth H",
-          "campbelltown": false
-        },
-        {
-          "name": "Della-Torre E",
-          "campbelltown": false
-        },
-        {
-          "name": "Dong L",
-          "campbelltown": false
-        },
-        {
-          "name": "Silva GD",
-          "campbelltown": false
-        },
-        {
-          "name": "Ebbo M",
-          "campbelltown": false
-        },
-        {
-          "name": "El-Saadany H",
-          "campbelltown": false
-        },
-        {
-          "name": "Falaki A",
-          "campbelltown": false
-        },
-        {
-          "name": "Freitag S",
-          "campbelltown": false
-        },
-        {
-          "name": "Gray ST",
-          "campbelltown": false
-        },
-        {
-          "name": "Hart PA",
-          "campbelltown": false
-        },
-        {
-          "name": "Hedgire SS",
-          "campbelltown": false
-        },
-        {
-          "name": "Hernandez-Barco Y",
-          "campbelltown": false
-        },
-        {
-          "name": "Hernández-Molina G",
-          "campbelltown": false
-        },
-        {
-          "name": "Hughes-Hallett A",
-          "campbelltown": false
-        },
-        {
-          "name": "Inoue D",
-          "campbelltown": false
-        },
-        {
-          "name": "Kambadakone AR",
-          "campbelltown": false
-        },
-        {
-          "name": "Kamisawa T",
-          "campbelltown": false
-        },
-        {
-          "name": "Karadag O",
-          "campbelltown": false
-        },
-        {
-          "name": "Katz G",
-          "campbelltown": false
-        },
-        {
-          "name": "Kawano M",
-          "campbelltown": false
-        },
-        {
-          "name": "Keat K",
-          "campbelltown": true
-        },
-        {
-          "name": "Kilian A",
-          "campbelltown": false
-        },
-        {
-          "name": "Kleger A",
-          "campbelltown": false
-        },
-        {
-          "name": "Lanzillotta M",
-          "campbelltown": false
-        },
-        {
-          "name": "Löhr JM",
-          "campbelltown": false
-        },
-        {
-          "name": "Lydston M",
-          "campbelltown": false
-        },
-        {
-          "name": "Martin-Nares E",
-          "campbelltown": false
-        },
-        {
-          "name": "Martinez-Valle F",
-          "campbelltown": false
-        },
-        {
-          "name": "Masamune A",
-          "campbelltown": false
-        },
-        {
-          "name": "Meysami A",
-          "campbelltown": false
-        },
-        {
-          "name": "Murphy P",
-          "campbelltown": false
-        },
-        {
-          "name": "Nakayamada S",
-          "campbelltown": false
-        },
-        {
-          "name": "Okazaki K",
-          "campbelltown": false
-        },
-        {
-          "name": "Park WG",
-          "campbelltown": false
-        },
-        {
-          "name": "Provencher A",
-          "campbelltown": false
-        },
-        {
-          "name": "Provencher K",
-          "campbelltown": false
-        },
-        {
-          "name": "Rebours V",
-          "campbelltown": false
-        },
-        {
-          "name": "Riddle S",
-          "campbelltown": false
-        },
-        {
-          "name": "Saeki T",
-          "campbelltown": false
-        },
-        {
-          "name": "Schleinitz N",
-          "campbelltown": false
-        },
-        {
-          "name": "Sharma A",
-          "campbelltown": false
-        },
-        {
-          "name": "Skelly K",
-          "campbelltown": false
-        },
-        {
-          "name": "Tanaka Y",
-          "campbelltown": false
-        },
-        {
-          "name": "Tomlinson JAP",
-          "campbelltown": false
-        },
-        {
-          "name": "Travers B",
-          "campbelltown": false
-        },
-        {
-          "name": "Tsuboi H",
-          "campbelltown": false
-        },
-        {
-          "name": "Uchida K",
-          "campbelltown": false
-        },
-        {
-          "name": "Umehara H",
-          "campbelltown": false
-        },
-        {
-          "name": "Vaglio A",
-          "campbelltown": false
-        },
-        {
-          "name": "Yamamoto M",
-          "campbelltown": false
-        },
-        {
-          "name": "Yoshifuji H",
-          "campbelltown": false
-        },
-        {
-          "name": "Zhang W",
-          "campbelltown": false
-        },
-        {
-          "name": "Stone JH",
-          "campbelltown": false
-        },
-        {
-          "name": "Khosroshahi A",
-          "campbelltown": false
-        }
-      ],
-      "campbelltownLed": false,
-      "departments": [],
-      "keywords": [],
-      "abstract": "IgG4-related disease is a chronic, immune-mediated, systemic condition that presents as tumour-like masses. Since publication of the last international consensus statement on the treatment of IgG4-related disease in 2015, the related literature has expanded considerably, with two phase 3, randomised, placebo-controlled trials published within the past 2 years. This foundation of evidence for treatment decisions justified new, dedicated treatment guidelines. 62 investigators-comprising 52 physicians, one medical reference librarian, eight patients, and one caregiver from 15 countries across six continents-were assembled to form a treatment guidelines group. The physicians had a broad range of specialties and patient representation spanned the full spectrum of organ involvement. The treatment guidelines group generated 183 candidate questions, which were consolidated into 40 final questions approved by the IgG4ward! Advisory Board. These questions formed the basis of a systematic literature search, led by a medical reference librarian, which informed the development of 28 treatment statements. Supporting evidence for each statement was independently graded using the 2011 Oxford…"
     },
     {
       "pmid": "43039103",
@@ -3816,83 +3924,6 @@
         "outcomes"
       ],
       "abstract": "Background and objectives: Despite the substantial global burden of mental illnesses, there remains limited evidence evaluating the effectiveness of inpatient Models of Care (MOCs) for adolescents. This paper compares the effectiveness of an innovative MOC, the Brief Intervention MOC (BIMOC), with the Traditional MOC in an acute adolescent inpatient unit. Comparisons were based on clinical outcome measures and several Key Performance Indicators (KPIs) (length of stay, 28-day readmission rate, 7-day follow-up rate, seclusion rate, and self-harm incidents), which were tracked over the subsequent years to evaluate BIMOC's effectiveness and sustainability. Materials and Methods: A retrospective, single-center, quasi-experimental non-randomized before-and-after study using historical controls was conducted. Clinical outcomes were assessed using the Health of the Nation Outcome Scales for Children and Adolescents (HoNOSCA) and the Children's Global Assessment Scale (CGAS). Service-level KPIs were compared across models. Descriptive statistics, paired-samples t -tests, Cohen's d, and z-tests were used to evaluate changes within models and compare outcomes between models. Results: Within…"
-    },
-    {
-      "pmid": "42764356",
-      "doi": "10.1111/ans.70958",
-      "title": "Multidisciplinary Colorectal Cancer Care in Regional Australia: A Practical Pathway.",
-      "journal": "ANZ journal of surgery",
-      "journalAbbrev": "ANZ J Surg",
-      "year": 2026,
-      "month": 9,
-      "authors": [
-        {
-          "name": "Bhorat N",
-          "campbelltown": false
-        },
-        {
-          "name": "Cattanach D",
-          "campbelltown": false
-        },
-        {
-          "name": "Chen M",
-          "campbelltown": false
-        },
-        {
-          "name": "Cheong J",
-          "campbelltown": false
-        },
-        {
-          "name": "Chiam HC",
-          "campbelltown": false
-        },
-        {
-          "name": "Flynn J",
-          "campbelltown": false
-        },
-        {
-          "name": "Hamilton R",
-          "campbelltown": true
-        },
-        {
-          "name": "Joy H",
-          "campbelltown": false
-        },
-        {
-          "name": "Knox R",
-          "campbelltown": false
-        },
-        {
-          "name": "Lamparelli M",
-          "campbelltown": false
-        },
-        {
-          "name": "Mackrill D",
-          "campbelltown": false
-        },
-        {
-          "name": "Naidoo M",
-          "campbelltown": false
-        },
-        {
-          "name": "Prinsloo P",
-          "campbelltown": false
-        },
-        {
-          "name": "Ruggiero B",
-          "campbelltown": false
-        },
-        {
-          "name": "Smith N",
-          "campbelltown": false
-        }
-      ],
-      "campbelltownLed": false,
-      "departments": [
-        "Surgery"
-      ],
-      "keywords": [],
-      "abstract": ""
     },
     {
       "pmid": "42814486",

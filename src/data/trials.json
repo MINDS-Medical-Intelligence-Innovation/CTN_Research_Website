@@ -1,7 +1,48 @@
 {
-  "generated": "2026-12-19T01:46:00.397Z",
+  "generated": "2026-12-26T02:41:10.458Z",
   "source": "clinicaltrials.gov",
   "items": [
+    {
+      "nctId": "NCT07361302",
+      "title": "A Study to Test if Tenecteplase Helps People to Recover From an Acute Stroke When Given More Than 4.5 Hours After the Person Was Last Seen Well",
+      "status": "RECRUITING",
+      "phase": "PHASE3",
+      "conditions": [
+        "Acute Ischemic Stroke"
+      ],
+      "facility": "Campbelltown Hospital",
+      "url": "https://clinicaltrials.gov/study/NCT07361302",
+      "briefSummary": "This study is open to adults who had an acute stroke caused by a clot blocking a blood vessel in the brain (acute ischemic stroke). This study is for people who had an acute stroke or woke up with a stroke and were last seen well more than 4.5 hours before joining the study. Participants need to have imaging that shows there is brain tissue that can still be saved. They also should not be planned to receive a procedure to remove the blood clot. The purpose of this study is to find out whether a medicine called tenecteplase helps people recover from an acute stroke. Tenecteplase is already…",
+      "lastUpdate": "2026-12-22"
+    },
+    {
+      "nctId": "NCT07789015",
+      "title": "A Study to Understand How Nerandomilast Works in People With Active Idiopathic Inflammatory Myopathies",
+      "status": "RECRUITING",
+      "phase": "PHASE3",
+      "conditions": [
+        "Idiopathic Inflammatory Myopathies"
+      ],
+      "facility": "Campbelltown Hospital",
+      "url": "https://clinicaltrials.gov/study/NCT07789015",
+      "briefSummary": "This study is open to adults aged 18 and older who have a condition known as active idiopathic inflammatory myopathy (IIM) or myositis. People can participate if they have a specific type of myositis. The purpose of this study is to find out whether a medicine called nerandomilast improves IIM symptoms. Participants are put into 2 groups randomly, which means by chance. One group takes nerandomilast tablets and the other group takes placebo tablets. Placebo tablets look like nerandomilast tablets but do not contain any medicine. Participants take nerandomilast or placebo twice a day for 1…",
+      "lastUpdate": "2026-12-22"
+    },
+    {
+      "nctId": "NCT06846671",
+      "title": "A Study of Tacabrutideg (BGB-16673) Compared to Investigator's Choice in Participants With Chronic Lymphocytic Leukemia or Small Lymphocytic Lymphoma Previously Exposed to Both Bruton Tyrosine Kinase (BTK) and B-cell Leukemia/Lymphoma 2 Protein (BCL2) Inhibitors",
+      "status": "RECRUITING",
+      "phase": "PHASE3",
+      "conditions": [
+        "CLL",
+        "Chronic Lymphocytic Leukemia",
+        "SLL"
+      ],
+      "facility": "Campbelltown Hospital",
+      "url": "https://clinicaltrials.gov/study/NCT06846671",
+      "briefSummary": "The purpose of this study is to investigate the efficacy and safety of tacabrutideg compared with investigator's choice (idelalisib plus rituximab \\[for CLL only\\] or bendamustine plus rituximab or venetoclax plus rituximab retreatment) in participants with chronic lymphocytic leukemia (CLL) or small lymphocytic lymphoma (SLL) previously exposed to both BTK inhibitors (BTKi) and BCL2 inhibitors (BCL2i).",
+      "lastUpdate": "2026-12-22"
+    },
     {
       "nctId": "NCT05646862",
       "title": "A Study Evaluating the Efficacy and Safety of Inavolisib Plus Fulvestrant Compared With Alpelisib Plus Fulvestrant in Participants With HR-Positive, HER2-Negative, PIK3CA Mutated, Locally Advanced or Metastatic Breast Cancer Post CDK4/6i and Endocrine Combination Therapy",
@@ -40,19 +81,6 @@
       "url": "https://clinicaltrials.gov/study/NCT05920356",
       "briefSummary": "The primary objectives are to compare progression-free survival (PFS) and overall survival (OS) in participants who receive sotorasib with platinum doublet chemotherapy versus participants who receive pembrolizumab with platinum doublet chemotherapy.",
       "lastUpdate": "2026-12-10"
-    },
-    {
-      "nctId": "NCT07361302",
-      "title": "A Study to Test if Tenecteplase Helps People to Recover From an Acute Stroke When Given More Than 4.5 Hours After the Person Was Last Seen Well",
-      "status": "RECRUITING",
-      "phase": "PHASE3",
-      "conditions": [
-        "Acute Ischemic Stroke"
-      ],
-      "facility": "Campbelltown Hospital",
-      "url": "https://clinicaltrials.gov/study/NCT07361302",
-      "briefSummary": "This study is open to adults who had an acute stroke caused by a clot blocking a blood vessel in the brain (acute ischemic stroke). This study is for people who had an acute stroke or woke up with a stroke and were last seen well more than 4.5 hours before joining the study. Participants need to have imaging that shows there is brain tissue that can still be saved. They also should not be planned to receive a procedure to remove the blood clot. The purpose of this study is to find out whether a medicine called tenecteplase helps people recover from an acute stroke. Tenecteplase is already…",
-      "lastUpdate": "2026-12-09"
     },
     {
       "nctId": "NCT06758401",
@@ -170,19 +198,6 @@
       "url": "https://clinicaltrials.gov/study/NCT04562389",
       "briefSummary": "This is a global, multicenter, 2-part study to evaluate the efficacy and safety of selinexor plus ruxolitinib in JAK inhibitor (JAKi) treatment-naïve myelofibrosis (MF) participants. The study will be conducted in two phases: Phase 1 (open-label) and Phase 3 (double-blind). Phase 1 (enrollment completed) was an open-label evaluation of the safety and recommended Phase 2 dose (RP2D) of selinexor in combination with ruxolitinib and included a dose escalation using a standard 3+3 design (Phase 1a) and a dose expansion part (Phase 1b). Phase 3 (ongoing), double-blind, placebo-controlled part of…",
       "lastUpdate": "2026-12-14"
-    },
-    {
-      "nctId": "NCT07789015",
-      "title": "A Study to Understand How Nerandomilast Works in People With Active Idiopathic Inflammatory Myopathies",
-      "status": "NOT_YET_RECRUITING",
-      "phase": "PHASE3",
-      "conditions": [
-        "Idiopathic Inflammatory Myopathies"
-      ],
-      "facility": "Campbelltown Hospital",
-      "url": "https://clinicaltrials.gov/study/NCT07789015",
-      "briefSummary": "This study is open to adults aged 18 and older who have a condition known as active idiopathic inflammatory myopathy (IIM) or myositis. People can participate if they have a specific type of myositis. The purpose of this study is to find out whether a medicine called nerandomilast improves IIM symptoms. Participants are put into 2 groups randomly, which means by chance. One group takes nerandomilast tablets and the other group takes placebo tablets. Placebo tablets look like nerandomilast tablets but do not contain any medicine. Participants take nerandomilast or placebo twice a day for 1…",
-      "lastUpdate": "2026-11-27"
     },
     {
       "nctId": "NCT06459180",
